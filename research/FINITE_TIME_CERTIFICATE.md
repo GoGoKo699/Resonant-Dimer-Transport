@@ -4,7 +4,7 @@
 
 Keep the infinite-lattice Hamiltonian, onsite source, and unconditional position
 measurement in the [author account](AUTHOR_ACCOUNT.md). Fix $`J>0`$,
-$`1/2<z<1`$, and $`U>U_c`$. Write $`E(P)=E_d(P;U)`$ and $`Z(P)=Z(P;U)`$.
+$`1/2 \lt z \lt 1`$, and $`U>U_c`$. Write $`E(P)=E_d(P;U)`$ and $`Z(P)=Z(P;U)`$.
 All momentum norms below use $`dP/(2\pi)`$. Set
 
 ```math
@@ -38,7 +38,7 @@ b_P(t)=\int_{\mathbb{R}}e^{-itE}w_{P,U}(E)\,dE.
 ```
 
 Its mass is $`1-Z(P)`$, as established in the [transport proof](TRANSPORT_PROOF.md).
-For an auxiliary momentum margin $`0<r<\pi/2`$, define
+For an auxiliary momentum margin $`0 \lt r \lt \pi/2`$, define
 
 ```math
 \mathcal K_r=\{P:r\le |P|\le\pi-r\},\qquad
@@ -59,7 +59,7 @@ Here total variation is with respect to **energy**, including the extension
 by zero; it has inverse-energy units. The margin $`r`$ is solely a proof
 parameter. Every momentum is still present in the physical state.
 
-For an auxiliary scaled-velocity margin $`0<h<s/2`$, put
+For an auxiliary scaled-velocity margin $`0 \lt h \lt s/2`$, put
 
 ```math
 W=\int\frac{dP}{2\pi}Z(P)^2,\quad
@@ -102,8 +102,8 @@ There is an explicit sufficient-time prescription. Fix a relative accuracy
 $`0<\varepsilon\le1`$ and write $`q=q(s)>0`$. Choose
 
 ```math
-0 < r\le\frac{\pi\varepsilon^2q}{288},\qquad
-0 < h < s/2\ \text{such that}\ S(s,h)\le\frac{\varepsilon q}{6}.
+0 \lt r\le\frac{\pi\varepsilon^2q}{288},\qquad
+0 \lt h \lt s/2\ \text{such that}\ S(s,h)\le\frac{\varepsilon q}{6}.
 ```
 
 **(F5)**
@@ -319,7 +319,7 @@ Z_1=\frac{2L^4}{U^2g^3}(l_1+v_*).
 Then $`\|Z'\|_2\le Z_1`$, $`\|E''Z\|_2\le M_2\sqrt W`$, and these
 bounds can replace the norms in (F3). They are not sharp detuning estimates.
 
-For completeness, $`E`$ is real analytic on $`0<P<\pi`$: locally split the
+For completeness, $`E`$ is real analytic on $`0 \lt P \lt \pi`$: locally split the
 relative-momentum integral into neighborhoods of the two separated cusps,
 center each such neighborhood on its cusp, and use analytic parameter
 dependence of the other dispersion factor and the positive resolvent gap.
@@ -347,7 +347,7 @@ Their energies are
 
 ```math
 T=\epsilon(P),\qquad m=2\epsilon(P/2),\qquad
-M_P=2\epsilon(\pi-P/2),\qquad T < m < M_P.
+M_P=2\epsilon(\pi-P/2),\qquad T \lt m \lt M_P.
 ```
 
 All three values remain separated on this compact momentum interval.

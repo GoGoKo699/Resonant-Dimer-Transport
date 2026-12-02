@@ -3,7 +3,7 @@
 ## 1. Result and meaning of the time bound
 
 Keep the infinite-lattice Hamiltonian, onsite source $`|0,0\rangle`$, and
-unconditional same-site position measurement. Fix $`J>0`$ and $`1/2<z<1`$.
+unconditional same-site position measurement. Fix $`J>0`$ and $`1/2 \lt z \lt 1`$.
 As in the [detuning theorem](DETUNING_CROSSOVER.md), write
 
 ```math
@@ -126,14 +126,14 @@ a_P''(q)\le-m_z,\qquad m_z=z(1-z)2^{z-1} > 0.
 
 **(F6)**
 
-Indeed, for $`0<k<2\pi`$,
+Indeed, for $`0 \lt k \lt 2\pi`$,
 $`f''(k)=-z2^{z-2}\sin^{z-2}(k/2)[1-z\cos^2(k/2)]`$.
 The upper arc alone provides a preimage at every interior band energy.
 Write $`q=P/2+d`$ on this arc and $`s=e-T_P>0`$. Hölder continuity gives
 $`s\le2d^z`$, while
 
 ```math
-0 < a_P'(q)\le2L_1d^{z-1},\qquad
+0 \lt a_P'(q)\le2L_1d^{z-1},\qquad
 L_1=z(2/\pi)^{z-1}.
 ```
 
@@ -168,7 +168,7 @@ that the real part of the resolvent is separated from $`1/u`$.
 
 ### 2.2 Regular-energy derivative bounds, uniform at merging critical values
 
-Take $`0<h\le1`$ and restrict to band energies whose distance from each of
+Take $`0 \lt h\le1`$ and restrict to band energies whose distance from each of
 $`T_P,B_{0,P},B_{\pi,P}`$ is at least $`h`$. At every preimage, Hölder continuity
 of $`a_P`$ implies distance at least $`(h/2)^{1/z}`$ from either momentum cusp.
 Strong concavity on each arc, measured from its smooth maximum, implies
@@ -274,7 +274,7 @@ Here $`R_1,R_2`$ bound the last two quantities in (F8), $`C_m`$ bounds $`m_P'`$,
 and $`W_1`$ bounds the coefficient in (F9). The factor $`2^{4/z+1/2}`$ accounts
 for replacing distance $`h`$ by $`h/2`$ inside the Hilbert-transform cutoff.
 The bounds on $`L_2,L_3`$ follow directly from the differentiated sine power
-and $`\sin(d/2)\ge d/\pi`$, $`0<d\le\pi`$. The eight boundary terms and
+and $`\sin(d/2)\ge d/\pi`$, $`0 \lt d\le\pi`$. The eight boundary terms and
 length bound four explain the last two terms of $`\mathcal C_z`$.
 Thus (F10) supplies a finite constant for every fixed exponent in the open
 window. No uniformity is asserted as $`z`$ tends to an endpoint.
@@ -364,7 +364,7 @@ Let $`W_c=\int Z^2dP/(2\pi)`$, $`v_\delta(P)=\delta\lambda'(P)`$, and define
 p(t,s)&=\sum_{|\delta j/\tau| > s} C_j(t),\\
 q(s)&=\int\frac{dP}{2\pi}Z(P)^2\mathbf{1}_{\{|v_\delta(P)| > s\}},\\
 \mathcal B_\delta(s,a)&=\int\frac{dP}{2\pi}Z(P)^2
- \mathbf{1}_{\{\,||v_\delta(P)|-s|\le2a\,\}},\quad0 < a < s/2.
+ \mathbf{1}_{\{\,||v_\delta(P)|-s|\le2a\,\}},\quad0 \lt a \lt s/2.
 \end{aligned}
 ```
 
@@ -449,7 +449,7 @@ nonlocal pole component has not been removed from the preparation.
 ## 6. From the error bound to the joint limit
 
 Set $`s_\delta=\theta\delta v_{\max}(U)/J\to\theta K_z`$ and choose $`a=\delta`$.
-For sufficiently small detuning, $`0<a<s_\delta/2`$. The detuning
+For sufficiently small detuning, $`0 \lt a \lt s_\delta/2`$. The detuning
 proof confines the positive-velocity superlevel sets to a compact interval
 of $`k=P/\rho`$, uniformly in small $`\delta`$. Its uniform velocity/residue
 limits and the zero-measure level set $`\{|V_z|=\theta K_z\}`$ imply
@@ -479,7 +479,7 @@ $`L_z^{\rm time}=(5z+1)/(1-z)`$. A direct computation gives
 ```math
 M_z-L_z^{\rm time}
 =\frac{-44z^2+53z-6}{4(1-z)(2z-1)} > 0
-\quad(1/2 < z < 1).
+\quad(1/2 \lt z \lt 1).
 ```
 
 The numerator is concave and positive at both endpoints of $`[1/2,1]`$.

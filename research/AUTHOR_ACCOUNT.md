@@ -25,7 +25,7 @@ one-dimensional lattice. In units of lattice spacing and Planck's constant
 equal to one, both particles have dispersion
 
 ```math
-\epsilon_z(k)=J[2-2\cos k]^{z/2},\qquad J > 0,\quad \frac12 < z < 1.
+\epsilon_z(k)=J[2-2\cos k]^{z/2},\qquad J > 0,\quad \frac12 \lt z \lt 1.
 ```
 
 They attract only when their positions coincide, with potential
@@ -220,7 +220,7 @@ source and coincidence detection of the resulting relative state. Consequently,
 
 ```math
 W_b=\int\frac{dP}{2\pi}Z(P),\qquad
-\lim_{t\to\infty}\sum_j C_j(t)=W_c < W_b.
+\lim_{t\to\infty}\sum_j C_j(t)=W_c \lt W_b.
 ```
 
 The asymptotic coincidence mass is not the probability of occupying the bound
@@ -269,7 +269,7 @@ PR(P)\to a\quad\Longrightarrow\quad
 M_{R(P)}(P)\to\int_{-a}^{a}|\phi_z(y)|^2dy.
 ```
 
-For any fixed target overlap $`0<q<1`$, the minimum relative radius therefore
+For any fixed target overlap $`0 \lt q \lt 1`$, the minimum relative radius therefore
 obeys
 
 ```math

@@ -76,7 +76,7 @@ Translation invariance conserves total momentum $`P`$. Write the individual
 momenta as $`P/2+q`$ and $`P/2-q`$. Their free energies add:
 
 ```math
-\epsilon_z(k)=J[2-2\cos k]^{z/2},\qquad J > 0,\quad \frac12 < z < 1,
+\epsilon_z(k)=J[2-2\cos k]^{z/2},\qquad J > 0,\quad \frac12 \lt z \lt 1,
 \qquad
 A_P(q)=\epsilon_z(q+P/2)+\epsilon_z(q-P/2).
 ```
@@ -99,7 +99,7 @@ dispersion. The reduction and the fractional dispersion are specified here;
 they are not additional models taught by the book.
 
 For this exponent window the free lower edge is $`T_P=\epsilon_z(P)`$.
-A relative bound state means $`E_d(P;U)<T_P`$. At resonance and $`P\ne0`$
+A relative bound state means $`E_d(P;U) \lt T_P`$. At resonance and $`P\ne0`$
 its energy is positive relative to the global free minimum, while still
 below its own fiber continuum. These two energy comparisons are distinct.
 
@@ -145,7 +145,7 @@ not identify that residue with $`Z`$.
 
 For this section only, replace the fractional dispersion by
 $`\epsilon_{\rm nn}(k)=2J(1-\cos k)`$. This is a separate ordinary lattice
-control, outside $`1/2<z<1`$; the fractional threshold formulas do not apply.
+control, outside $`1/2 \lt z \lt 1`$; the fractional threshold formulas do not apply.
 For $`-\pi\le P\le\pi`$, put $`a_P=4J\cos(P/2)\ge0`$. Then
 
 ```math
@@ -244,7 +244,7 @@ At $`U=U_c`$, subtract the rest loop and scale $`q=|P|x`$:
 ```math
 F_z(e)=\int_{\mathbb{R}}\frac{dx}{2\pi}
 \left[\frac1{|x+1/2|^z+|x-1/2|^z-e}-\frac1{2|x|^z}\right],
-\qquad F_z(c_z)=0,\quad 0 < c_z < 1.
+\qquad F_z(c_z)=0,\quad 0 \lt c_z \lt 1.
 ```
 
 The [spectral proof](SPECTRAL_PROOF.md) justifies the lattice limit and a

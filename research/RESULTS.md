@@ -5,7 +5,7 @@
 Two distinguishable particles move on the infinite one-dimensional lattice with dispersion
 
 ```math
-\epsilon_z(k)=J[2-2\cos k]^{z/2},\qquad J > 0,\quad \frac12 < z < 1,
+\epsilon_z(k)=J[2-2\cos k]^{z/2},\qquad J > 0,\quad \frac12 \lt z \lt 1,
 ```
 
 and contact attraction $`-U\delta_{x_a,x_b}`$. The preparation is $`|0,0\rangle`$. The measured probability is $`C_j(t)=|\langle j,j|e^{-itH}|0,0\rangle|^2`$, per initially prepared pair. Unequal final positions remain in the normalization. There is no band-prepared source, energy filtering, or time-averaged detector.
@@ -55,9 +55,9 @@ For each fixed relative accuracy there are detuning-independent constants such t
 ```math
 \mathcal T_z(\delta)=
 \begin{cases}
-\delta^{-(3z-1/2)/(1-z)},&1/2 < z < 3/4,\\
+\delta^{-(3z-1/2)/(1-z)},&1/2 \lt z \lt 3/4,\\
 \delta^{-7}\sqrt{\log(2/\delta)},&z=3/4,\\
-\delta^{-(5z-2)/(1-z)},&3/4 < z < 1.
+\delta^{-(5z-2)/(1-z)},&3/4 \lt z \lt 1.
 \end{cases}
 ```
 

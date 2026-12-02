@@ -2,7 +2,7 @@
 
 ## 1. Statement for the unchanged position measurement
 
-Fix $`1/2<z<1`$, $`J>0`$, and a fraction $`0<\theta<1`$. The Hamiltonian,
+Fix $`1/2 \lt z \lt 1`$, $`J>0`$, and a fraction $`0<\theta<1`$. The Hamiltonian,
 onsite pair source, and unconditional same-site position detector are those
 in [the author account](AUTHOR_ACCOUNT.md). Set
 
@@ -24,9 +24,9 @@ Define
 
 ```math
 \nu_z=\begin{cases}
-(3z-\tfrac12)/(1-z),&\tfrac12 < z < \tfrac34,\\
+(3z-\tfrac12)/(1-z),&\tfrac12 \lt z \lt \tfrac34,\\
 7,&z=\tfrac34,\\
-(5z-2)/(1-z),&\tfrac34 < z < 1,
+(5z-2)/(1-z),&\tfrac34 \lt z \lt 1,
 \end{cases}
 \qquad
 \ell_z(\delta)=\begin{cases}\sqrt{\log(2/\delta)},&z=\tfrac34,\\1,&z\ne\tfrac34.
@@ -306,7 +306,7 @@ the full analytic coefficient: subtracting only its constant term would
 leave square-root remainders whose derivatives are unbounded.
 
 Between the maxima, write
-$`\omega=m_P+dy`$, $`0<y<1`$. The leading boundary loop has real and
+$`\omega=m_P+dy`$, $`0 \lt y \lt 1`$. The leading boundary loop has real and
 imaginary parts
 
 ```math

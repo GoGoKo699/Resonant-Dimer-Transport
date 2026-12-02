@@ -23,7 +23,7 @@ The result includes the probability cost of local creation and detection, the sc
 The single-particle dispersion is
 
 ```math
-\epsilon_z(k)=J[2-2\cos k]^{z/2},\qquad J>0,\quad \tfrac12<z<1.
+\epsilon_z(k)=J[2-2\cos k]^{z/2},\qquad J>0,\quad \tfrac12 \lt z \lt 1.
 ```
 
 The interaction is $`-U\delta_{x_a,x_b}`$. Prepare $`|0,0\rangle`$, evolve, and measure both positions. The unconditional same-site probability is
