@@ -18,8 +18,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 40
     env:
-      CAPTURE_REVISION: 290e3dba8ce1d398b9f7af04479ae61314b74c80
-      CAPTURE_TREE: 5f8df8190f5dbdecf1dfdc3ccc0cc3515628c226
+      CAPTURE_REVISION: 68bd51fbc9829d4e4706f39a50778abc685915e0
+      CAPTURE_TREE: 4f6d765db318f7b500d5123f6ad4023b5f5d7738
       PROBE_PAGE: research/SUBCRITICAL_TRANSPORT.md
     steps:
       - name: Check out validation code

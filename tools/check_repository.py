@@ -10,7 +10,7 @@ import verify
 class Checks(unittest.TestCase):
  def test_01_source_integrity_and_reading(self):
   r=verify.static_checks();self.assertEqual(r['canonical_reports'],3)
-  self.assertEqual(r['research_pages'],15);self.assertGreaterEqual(r['local_links'],25)
+  self.assertEqual(r['research_pages'],17);self.assertGreaterEqual(r['local_links'],25)
  def test_02_owner_license(self):
   b=(ROOT/'LICENSE').read_bytes();self.assertEqual(hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest(),'e17a781bf47c4aadf18b68fc593846a1193b86c1')
  def test_03_proof_format_and_integrity(self):
