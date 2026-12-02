@@ -87,10 +87,12 @@ There is a unique $`c_z\in(0,1)`$ with $`F_z(c_z)=0`$. The microscopic spectral
 analysis gives
 
 ```math
-E_d(P)\sim Jc_z|P|^z,\quad
-E'_d(P)\sim Jzc_z\mathrm{sgn}(P)|P|^{z-1},\quad
-Z(P)\sim B_z|P|^{2z-1},\quad
+\begin{aligned}
+E_d(P)&\sim Jc_z|P|^z,\quad
+E'_d(P)\sim Jzc_z\mathrm{sgn}(P)|P|^{z-1},\\
+Z(P)&\sim B_z|P|^{2z-1},\quad
 B_z=\frac{J^2}{U_c^2F'_z(c_z)}.
+\end{aligned}
 ```
 
 For continuity points $`v>0`$, write
