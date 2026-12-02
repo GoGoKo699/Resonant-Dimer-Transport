@@ -180,13 +180,14 @@ roots give the following normal forms, with coefficients bounded above and
 away from zero independently of small $`P`$:
 
 ```math
-\begin{array}{c|cc}
- & u=\mathrm{Re}F_P & v=\mathrm{Im}F_P\\ \hline
-e=\mu_P-y & O(1),\quad u'=O(1)
- & c_Py^{-1/2}+O(1),\quad \partial_yv=-\tfrac12c_Py^{-3/2}+O(y^{-1/2})\\
-e=\mu_P+y & -c_Py^{-1/2}+O(1),\quad
- \partial_yu=\tfrac12c_Py^{-3/2}+O(y^{-1/2})
- & d_P+O(y),\quad v'=O(1).
+\begin{array}{l|l}
+ \text{Point and component} & \text{Value and derivative}\\ \hline
+ e=\mu_P-y,\quad u=\mathrm{Re}F_P & O(1),\quad u'=O(1)\\
+ e=\mu_P-y,\quad v=\mathrm{Im}F_P &
+ c_Py^{-1/2}+O(1),\quad \partial_yv=-\tfrac12c_Py^{-3/2}+O(y^{-1/2})\\
+ e=\mu_P+y,\quad u=\mathrm{Re}F_P &
+ -c_Py^{-1/2}+O(1),\quad \partial_yu=\tfrac12c_Py^{-3/2}+O(y^{-1/2})\\
+ e=\mu_P+y,\quad v=\mathrm{Im}F_P & d_P+O(y),\quad v'=O(1).
 \end{array}
 ```
 
@@ -397,11 +398,13 @@ the same estimates with $`P`$ in place of $`\rho`$. Set $`b=\max(P,\rho)`$.
 Splitting at $`|k|=Cb`$ gives
 
 ```math
-I_E\ge cJ^{-2}b^{1-2z},\quad
-|I_P|\le CJ^{-1}b^{-z},\quad
-|I_{PE}|\le CJ^{-2}b^{-2z},\quad
-I_{EE}\le CJ^{-3}b^{1-3z},\quad
-|I_{PP}|\le CJ^{-1}b^{-z-1}.
+\begin{aligned}
+ I_E&\ge cJ^{-2}b^{1-2z}, &
+ |I_P|&\le CJ^{-1}b^{-z},\\
+ |I_{PE}|&\le CJ^{-2}b^{-2z}, &
+ I_{EE}&\le CJ^{-3}b^{1-3z},\\
+ |I_{PP}|&\le CJ^{-1}b^{-z-1}.
+\end{aligned}
 ```
 
 **(O13)**

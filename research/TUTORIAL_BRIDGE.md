@@ -127,12 +127,12 @@ Choose a real positive contact amplitude. Normalization and the pole equation
 then imply
 
 ```math
-\psi_P(q)=\frac1{\sqrt{I'_P(E_d)}[A_P(q)-E_d]},
-\qquad
-\psi_P(r=0)=\int\frac{dq}{2\pi}\psi_P(q)
-=\frac1{U\sqrt{I'_P(E_d)}},
-\qquad
-Z(P;U)=\frac1{U^2I'_P(E_d)}.
+\begin{aligned}
+\psi_P(q)&=\frac1{\sqrt{I'_P(E_d)}[A_P(q)-E_d]},\\
+\psi_P(r=0)&=\int\frac{dq}{2\pi}\psi_P(q)
+=\frac1{U\sqrt{I'_P(E_d)}},\\
+Z(P;U)&=\frac1{U^2I'_P(E_d)}.
+\end{aligned}
 ```
 
 This is also the contact diagonal of the eigenfunction residue described in
@@ -158,12 +158,12 @@ The integral follows from $`\tan(q/2)`$ substitution. Its pole condition and
 energy derivative immediately give
 
 ```math
-E_d^{\rm nn}(P)=4J-\sqrt{U^2+16J^2\cos^2(P/2)},
-\qquad
-Z^{\rm nn}(P)=\frac{U}{\sqrt{U^2+16J^2\cos^2(P/2)}},
-\qquad
+\begin{aligned}
+E_d^{\rm nn}(P)&=4J-\sqrt{U^2+16J^2\cos^2(P/2)},\\
+Z^{\rm nn}(P)&=\frac{U}{\sqrt{U^2+16J^2\cos^2(P/2)}},\\
 \partial_P E_d^{\rm nn}(P)
-=\frac{4J^2\sin P}{\sqrt{U^2+16J^2\cos^2(P/2)}}.
+&=\frac{4J^2\sin P}{\sqrt{U^2+16J^2\cos^2(P/2)}}.
+\end{aligned}
 ```
 
 For every $`U>0`$ the branch is below its continuum and has bounded velocity.
@@ -187,12 +187,12 @@ In each bound fiber both source and detector are
 $`\chi`$. The contact spectral amplitude is
 
 ```math
-c_P(t)=\langle\chi,e^{-ith_P}\chi\rangle
-=Z(P)e^{-itE_d(P)}+b_P(t),
-\qquad
-b_P(t)=\int e^{-itE}w_P(E)\,dE,
-\qquad
-w_P(E)=\frac{\rho_{0,P}(E)}{|1-U I_P(E+i0)|^2}.
+\begin{aligned}
+c_P(t)&=\langle\chi,e^{-ith_P}\chi\rangle
+=Z(P)e^{-itE_d(P)}+b_P(t),\\
+b_P(t)&=\int e^{-itE}w_P(E)\,dE,\\
+w_P(E)&=\frac{\rho_{0,P}(E)}{|1-U I_P(E+i0)|^2}.
+\end{aligned}
 ```
 
 The book's pole and continuum language motivates this decomposition. The
@@ -252,10 +252,12 @@ separate differentiated limit; it does not differentiate an unspecified
 energy remainder. Its conclusions are
 
 ```math
-E_d(P)\sim Jc_z|P|^z,\qquad
-E'_d(P)\sim Jzc_z\mathrm{sgn}(P)|P|^{z-1},\qquad
-Z(P)\sim B_z|P|^{2z-1},\qquad
+\begin{aligned}
+E_d(P)&\sim Jc_z|P|^z,\quad
+E'_d(P)\sim Jzc_z\mathrm{sgn}(P)|P|^{z-1},\\
+Z(P)&\sim B_z|P|^{2z-1},\quad
 B_z=\frac{J^2}{U_c^2F'_z(c_z)}.
+\end{aligned}
 ```
 
 Large velocity selects momenta of order $`(J/v)^{1/(1-z)}`$. Integrating

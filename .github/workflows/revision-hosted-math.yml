@@ -19,8 +19,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: '911b2f9050ea0a5e2cdd1a2f5762d3bbc5547396'
-      CAPTURE_TREE: '7a91b184b34a5f98193702dfc54641db308f9adb'
+      CAPTURE_REVISION: '4c1991d695447c5d9641452271fba6701046a21f'
+      CAPTURE_TREE: 'ba2c7118df9a01a589ff7340c57fb8763e8b4bcd'
       PROBE_PAGE: 'research/SUBCRITICAL_TRANSPORT.md'
       PAGES_FILE: ''
       TEXT_CONTRACT: ''

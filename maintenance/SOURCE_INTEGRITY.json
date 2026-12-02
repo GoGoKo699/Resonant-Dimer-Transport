@@ -76,9 +76,9 @@
       "source_sha256": "eca48b286976e8b1e5863db76163bc99b60f3a0fcd864bafd812787668261cd5"
     },
     "research/AUTHOR_ACCOUNT.md": {
-      "bytes": 19464,
-      "change": "weaker-attraction proof and physical consequence and GitHub inequality notation",
-      "sha256": "60acc3b671459d3baf3c65195a40be36141c5da23a1b2accc364e6eabf908d20",
+      "bytes": 19493,
+      "change": "weaker-attraction proof and physical consequence and GitHub inequality notation and narrow-screen display layout",
+      "sha256": "28bd6125bc3a9f6225fcdac183b024d28187f9e120937c028a9ba773c1797b8a",
       "source_path": "research/AUTHOR_ACCOUNT.md",
       "source_sha256": "8a075962c03b91c6c467e9523b973e85d6104f7721f567217cccd65b908e68fd"
     },
@@ -118,9 +118,9 @@
       "source_sha256": "f3fd4326aba1a2f07fec03229dcf1765fab6b9c92fc226c8a90feeeda4f20f66"
     },
     "research/OBSERVATION_TIME.md": {
-      "bytes": 21579,
-      "change": "GitHub inequality notation",
-      "sha256": "93436f616ccb0410cbfd7c13f55b970fca0e029223322dd5bce890c74ed251cb",
+      "bytes": 21744,
+      "change": "GitHub inequality notation and narrow-screen display layout",
+      "sha256": "42c77998dc888b3d914c72b6762c356aef3d23cf374cb7a805b33912c3eae534",
       "source_path": "research/OBSERVATION_TIME.md",
       "source_sha256": "63e081f7f668bc0dcfc321073b4d5b784df0a0a78a921d7f5cd37601e91c025c"
     },
@@ -174,9 +174,9 @@
       "source_sha256": "27d6215f77b2febf98cd44de26a3dbce21a548562b4f683fcec5bfb09bcecaff"
     },
     "research/TUTORIAL_BRIDGE.md": {
-      "bytes": 14185,
-      "change": "weaker-attraction extension and milestone map and GitHub inequality notation",
-      "sha256": "e3eee97855e42a43479d7094eafb9efaaa0f314edc602308654eeb52443e813d",
+      "bytes": 14280,
+      "change": "weaker-attraction extension and milestone map and GitHub inequality notation and narrow-screen display layout",
+      "sha256": "03d8f0881f7a4134b3feb898128e60827e1e80f07b844240dab7c63c67673062",
       "source_path": "research/TUTORIAL_BRIDGE.md",
       "source_sha256": "4cd37ea834a909ff55d4a518dfb9c79b7cf64981c14d3ed40d5f42d045e1f29b"
     },
