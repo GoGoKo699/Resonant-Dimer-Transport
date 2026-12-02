@@ -224,8 +224,8 @@
     },
     "tools/check_repository.py": {
       "bytes": 3842,
-      "change": "verification orchestration",
-      "sha256": "e5da927ef65adf8dc7abf92745b67b967c5dc8a10b6f61911def92fe0fc746f9",
+      "change": "research page count includes the weaker-attraction proof and milestone map",
+      "sha256": "63daa7a31becf3e273f9c6846a7832b7dc4f883a5a62391c5c658c65ddc81c9d",
       "source_path": "tools/check_repository.py",
       "source_sha256": "a08965054092cebd53dc400db86984b0f4a0293c02973277122b03e302de3b5a"
     },
