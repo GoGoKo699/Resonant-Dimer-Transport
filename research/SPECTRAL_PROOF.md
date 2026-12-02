@@ -5,7 +5,7 @@
 Use two distinguishable particles, one of each species, on the infinite lattice $`\mathbb{Z}`$. Lattice spacing and $`\hbar`$ are one. Both have the dispersion
 
 ```math
-\epsilon_z(k)=J[2-2\cos k]^{z/2},\qquad J > 0,\quad \tfrac12 < z < 1.
+\epsilon_z(k)=J[2-2\cos k]^{z/2},\qquad J > 0,\quad \tfrac12 \lt z \lt 1.
 ```
 
 They interact only on the same site, with attractive potential $`-U\delta_{x_a,x_b},\ U>0`$. The complete Hamiltonian is bounded and self-adjoint in the two-particle sector. The Hamiltonian is time independent and translation invariant.
@@ -39,7 +39,7 @@ Its relative wave function is proportional to $`(A_P-E)^{-1}`$. For fixed $`P`$ 
 
 ## 2. The continuum edge and the rest threshold
 
-The chord identity and $`0<z<1`$ give
+The chord identity and $`0 \lt z \lt 1`$ give
 
 ```math
 |1-e^{i(p+q)}|^z\le (|1-e^{ip}|+|1-e^{iq}|)^z
@@ -65,7 +65,7 @@ U_c=2^{1+z}J\sqrt\pi\,
 
 **(3)**
 
-For $`U<U_c`$ there is no rest bound state. For $`U>U_c`$ there is exactly one negative rest eigenvalue. At $`U=U_c`$ the formal zero-energy solution is proportional to $`1/(2\epsilon_z(q))`$, hence behaves as $`\lvert q\rvert^{-z}`$. It is integrable but not square integrable for $`z>1/2`$. Thus the threshold is a resonance, not a normalizable zero-energy dimer.
+For $`U \lt U_c`$ there is no rest bound state. For $`U>U_c`$ there is exactly one negative rest eigenvalue. At $`U=U_c`$ the formal zero-energy solution is proportional to $`1/(2\epsilon_z(q))`$, hence behaves as $`\lvert q\rvert^{-z}`$. It is integrable but not square integrable for $`z>1/2`$. Thus the threshold is a resonance, not a normalizable zero-energy dimer.
 
 The parameter window is not arbitrary: $`z<1`$ permits a nonzero rest binding threshold, while $`z>1/2`$ makes the threshold solution nonnormalizable and the renormalized finite-energy difference ultraviolet convergent. These roles also occur in the two-body resonance analysis of [SFZ].
 
@@ -77,10 +77,10 @@ For $`a,b>0`$,
 \frac1{a+b}\le\frac14\left(\frac1a+\frac1b\right).
 ```
 
-Apply this pointwise to the two shifted dispersions and use translation invariance of the integral. For $`P\not\equiv0\pmod{2\pi}`$ the inequality is strict on a set of positive measure, so
+Apply this pointwise to the two shifted dispersions and use translation invariance of the integral. For $`P\bmod 2\pi\ne 0`$ the inequality is strict on a set of positive measure, so
 
 ```math
-I_P(0) < I_0(0).
+I_P(0) \lt I_0(0).
 ```
 
 **(4)**
@@ -102,7 +102,7 @@ I_P(E_{\rm th}(P)) > I_0(0).
 Since $`I_P(E)`$ is continuous and strictly increasing below the edge, (4)–(5) bracket exactly one eigenvalue at $`U=U_c`$:
 
 ```math
-\boxed{0 < E_d(P) < \epsilon_z(P)\quad\text{for every}\quad P\ne0.}
+\boxed{0 \lt E_d(P) \lt \epsilon_z(P)\quad\text{for every}\quad P\ne0.}
 ```
 
 **(6)**
@@ -298,16 +298,20 @@ For $`z=.75`$, $`V_c/J=1.4411355579\ldots`$. The ratios $`E_{\rm hc}/(JP^z)`$ ar
 For the contact model define $`U_c(P)=1/I_P(E_{\rm th}(P))`$. Equations (5) and (8) imply
 
 ```math
-U_c(P) < U_c\ (P\ne0),\qquad
+U_c(P) \lt U_c\ (P\ne0),\qquad
 \frac1{U_c(P)}-\frac1{U_c}
 =\frac{|P|^{1-z}}J[F_z(1)+o(1)].
 ```
 
 **(17)**
 
-In a joint weak-detuning limit, set $`h=J(U^{-1}-U_c^{-1})/\lvert P\rvert^{1-z}\ge0`$. Away from its threshold endpoint the universal bound equation is $`F_z(e)=h`$. It has a solution below continuum exactly for $`0\le h<F_z(1)`$; for $`h>F_z(1)`$ no such pole occurs in that scaling window. At equality the pole meets the continuum. This does not prove global monotonicity in $`P`$ or a unique critical momentum throughout the Brillouin zone.
+In a joint weak-detuning limit, set $`h=J(U^{-1}-U_c^{-1})/\lvert P\rvert^{1-z}\ge0`$. Away from its threshold endpoint the universal bound equation is $`F_z(e)=h`$. It has a solution below continuum exactly for $`0\le h \lt F_z(1)`$; for $`h>F_z(1)`$ no such pole occurs in that scaling window. At equality the pole meets the continuum. This does not prove global monotonicity in $`P`$ or a unique critical momentum throughout the Brillouin zone.
 
 A finite control with $`z=.75`$ and $`U=.7U_c`$ has no below-band contact state at $`P=.0001`$, but has one at $`P=.1`$. The momentum-dependent availability of binding itself is not a new general observation [ALMM, K23].
+
+The [weaker-attraction theorem](SUBCRITICAL_TRANSPORT.md) proves the unique
+displaced lattice threshold for sufficiently small detuning, and carries the
+pole merger into an exact velocity edge and an unconditional coincidence law.
 
 ## 9. Relationship to established work
 

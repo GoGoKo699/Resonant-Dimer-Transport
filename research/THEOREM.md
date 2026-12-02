@@ -5,7 +5,7 @@
 Two distinguishable particles on the infinite lattice have dispersion
 
 ```math
-\epsilon_z(k)=J[2-2\cos k]^{z/2},\qquad J > 0,\quad \frac12 < z < 1,
+\epsilon_z(k)=J[2-2\cos k]^{z/2},\qquad J > 0,\quad \frac12 \lt z \lt 1,
 ```
 
 and an onsite attraction $`-U\delta_{x_a,x_b}`$. The Hamiltonian is bounded and self-adjoint. Both particle numbers are fixed at one, and the Hamiltonian is time independent and translation invariant. Lattice spacing and $`\hbar`$ are one. The kinetic operator is the established fractional discrete Laplacian, with the exact short-distance kernel specified in the [spectral foundation](SPECTRAL_PROOF.md).
@@ -26,6 +26,8 @@ U_c=2^{1+z}J\sqrt\pi\,
 ```
 
 The primary claims below compare exactly $`U=U_c`$ with every fixed $`U>U_c`$, within the same source, detector and hopping model. They concern the infinite lattice followed by long time, with finite-time accuracy controlled separately in the [finite-time certificate](FINITE_TIME_CERTIFICATE.md).
+The [weaker-attraction theorem](SUBCRITICAL_TRANSPORT.md) treats
+$`U \lt U_c`$ close to the rest threshold, using the same physical experiment.
 
 ## 2. Spectral inputs
 
@@ -47,10 +49,10 @@ The below-continuum eigenvalue solves $`I_P(E_d)=1/U`$. The [spectral foundation
 At $`U=U_c`$, there is no normalizable rest bound state, but for every $`P\ne0`$ there is exactly one bound eigenvalue with
 
 ```math
-0 < E_d(P) < \epsilon_z(P)=E_{\rm th}(P).
+0 \lt E_d(P) \lt \epsilon_z(P)=E_{\rm th}(P).
 ```
 
-The continuum edge follows from subadditivity of the chord dispersion. The pole is bracketed by $`I_P(0)<I_0(0)`$ and $`I_P(E_{\rm th})>I_0(0)`$. The rest threshold state behaves as $`|q|^{-z}`$; its norm diverges since $`2z>1`$.
+The continuum edge follows from subadditivity of the chord dispersion. The pole is bracketed by $`I_P(0) \lt I_0(0)`$ and $`I_P(E_{\rm th})>I_0(0)`$. The rest threshold state behaves as $`|q|^{-z}`$; its norm diverges since $`2z>1`$.
 
 Define
 
@@ -90,7 +92,7 @@ The contact resolvent is the standard rank-one formula
 \langle1|(h_P-w)^{-1}|1\rangle=\frac{I_P(w)}{1-U I_P(w)}.
 ```
 
-The contact spectral measure has one atom plus an integrable density, as follows from the explicit dispersion and threshold structure. For $`0<P<\pi`$, $`A_P`$ is analytic on finitely many arcs, with the cusp minimum at $`q=P/2`$ on the half-circle and smooth extrema at $`0,\pi`$. It is strictly decreasing before the cusp and increasing afterward. At $`P=\pi`$, extrema have equal energy but there is no flat interval.
+The contact spectral measure has one atom plus an integrable density, as follows from the explicit dispersion and threshold structure. For $`0 \lt P \lt \pi`$, $`A_P`$ is analytic on finitely many arcs, with the cusp minimum at $`q=P/2`$ on the half-circle and smooth extrema at $`0,\pi`$. It is strictly decreasing before the cusp and increasing afterward. At $`P=\pi`$, extrema have equal energy but there is no flat interval.
 
 At regular interior energies the pushforward free density is positive, so the contact resolvent is absolutely continuous there. The possible exceptional energies form a finite set. An eigenvector coupled to the source at an energy within the continuum would have to be proportional to $`(A_P-E)^{-1}`$. It is not square integrable: at a regular preimage there is a squared inverse linear zero; at a smooth extremum an even stronger singularity; and at a lower cusp the square behaves as $`|q-q_0|^{-2z}`$ with $`2z>1`$. An eigenvector uncoupled from the source would be an eigenvector of multiplication by $`A_P`$, which has no positive-measure level set. Thus the exceptional set carries no contact atoms. It also cannot support a singular continuous measure because it is finite. Above the band an attractive rank-one perturbation has no eigenvalue.
 
@@ -147,7 +149,7 @@ In particular,
 \lim_{t\to\infty}\sum_jC_j(t)=W_c,
 ```
 
-whereas the conserved bound-sector population is $`W_b=\int Z(P)dP/(2\pi)`$. The second overlap at the detector is essential: $`W_c<W_b`$.
+whereas the conserved bound-sector population is $`W_b=\int Z(P)dP/(2\pi)`$. The second overlap at the detector is essential: $`W_c \lt W_b`$.
 
 At continuity points $`v>0`$, let $`Q(v)`$ be the long-time probability of a coincidence outside $`|X|\le vt`$. Then
 
@@ -204,7 +206,7 @@ Let $`\phi_z(y)=\int e^{ixy}h_z(x)dx/(2\pi)`$, understood initially in $`L^2`$. 
 
 ```math
 s_P(y)=P^{-1/2}\psi_P(r),\quad
-P(r-\tfrac12)\le y < P(r+\tfrac12).
+P(r-\tfrac12)\le y \lt P(r+\tfrac12).
 ```
 
 Then $`s_P\to\phi_z`$ in $`L^2(\mathbb{R},dy)`$. To check that lattice sampling has not been silently replaced by interpolation, the inverse Fourier transform of $`h_P`$ is the normalized band-limited interpolation. Its inner product with $`s_P`$ is exactly
@@ -233,7 +235,7 @@ This follows from orthogonal projection, with equality for the normalized restri
 
 **(5)**
 
-Here $`\mathcal M_z(0)=0`$ and $`\mathcal M_z(\infty)=1`$. Therefore any fixed target overlap $`0<q<1`$ requires relative source radius of order $`1/P`$, and a sufficiently large constant times $`1/P`$ suffices. More explicitly, $`PR\to0`$ forces the best overlap to zero; $`PR\to\infty`$ makes the best overlap tend to one. This is a kinematic overlap optimum. It applies fiberwise and to suitably narrow normalizable momentum wave packets; its radius quantifies state support rather than preparation dynamics.
+Here $`\mathcal M_z(0)=0`$ and $`\mathcal M_z(\infty)=1`$. Therefore any fixed target overlap $`0 \lt q \lt 1`$ requires relative source radius of order $`1/P`$, and a sufficiently large constant times $`1/P`$ suffices. More explicitly, $`PR\to0`$ forces the best overlap to zero; $`PR\to\infty`$ makes the best overlap tend to one. This is a kinematic overlap optimum. It applies fiberwise and to suitably narrow normalizable momentum wave packets; its radius quantifies state support rather than preparation dynamics.
 
 Combining with the branch velocity gives the size scale at large $`v`$:
 

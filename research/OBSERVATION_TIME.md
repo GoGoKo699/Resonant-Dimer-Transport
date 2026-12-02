@@ -2,7 +2,7 @@
 
 ## 1. Statement for the unchanged position measurement
 
-Fix $`1/2<z<1`$, $`J>0`$, and a fraction $`0<\theta<1`$. The Hamiltonian,
+Fix $`1/2 \lt z \lt 1`$, $`J>0`$, and a fraction $`0<\theta<1`$. The Hamiltonian,
 onsite pair source, and unconditional same-site position detector are those
 in [the author account](AUTHOR_ACCOUNT.md). Set
 
@@ -24,9 +24,9 @@ Define
 
 ```math
 \nu_z=\begin{cases}
-(3z-\tfrac12)/(1-z),&\tfrac12 < z < \tfrac34,\\
+(3z-\tfrac12)/(1-z),&\tfrac12 \lt z \lt \tfrac34,\\
 7,&z=\tfrac34,\\
-(5z-2)/(1-z),&\tfrac34 < z < 1,
+(5z-2)/(1-z),&\tfrac34 \lt z \lt 1,
 \end{cases}
 \qquad
 \ell_z(\delta)=\begin{cases}\sqrt{\log(2/\delta)},&z=\tfrac34,\\1,&z\ne\tfrac34.
@@ -180,13 +180,14 @@ roots give the following normal forms, with coefficients bounded above and
 away from zero independently of small $`P`$:
 
 ```math
-\begin{array}{c|cc}
- & u=\mathrm{Re}F_P & v=\mathrm{Im}F_P\\ \hline
-e=\mu_P-y & O(1),\quad u'=O(1)
- & c_Py^{-1/2}+O(1),\quad \partial_yv=-\tfrac12c_Py^{-3/2}+O(y^{-1/2})\\
-e=\mu_P+y & -c_Py^{-1/2}+O(1),\quad
- \partial_yu=\tfrac12c_Py^{-3/2}+O(y^{-1/2})
- & d_P+O(y),\quad v'=O(1).
+\begin{array}{l|l}
+ \text{Point and component} & \text{Value and derivative}\\ \hline
+ e=\mu_P-y,\quad u=\mathrm{Re}F_P & O(1),\quad u'=O(1)\\
+ e=\mu_P-y,\quad v=\mathrm{Im}F_P &
+ c_Py^{-1/2}+O(1),\quad \partial_yv=-\tfrac12c_Py^{-3/2}+O(y^{-1/2})\\
+ e=\mu_P+y,\quad u=\mathrm{Re}F_P &
+ -c_Py^{-1/2}+O(1),\quad \partial_yu=\tfrac12c_Py^{-3/2}+O(y^{-1/2})\\
+ e=\mu_P+y,\quad v=\mathrm{Im}F_P & d_P+O(y),\quad v'=O(1).
 \end{array}
 ```
 
@@ -306,7 +307,7 @@ the full analytic coefficient: subtracting only its constant term would
 leave square-root remainders whose derivatives are unbounded.
 
 Between the maxima, write
-$`\omega=m_P+dy`$, $`0<y<1`$. The leading boundary loop has real and
+$`\omega=m_P+dy`$, $`0 \lt y \lt 1`$. The leading boundary loop has real and
 imaginary parts
 
 ```math
@@ -397,11 +398,13 @@ the same estimates with $`P`$ in place of $`\rho`$. Set $`b=\max(P,\rho)`$.
 Splitting at $`|k|=Cb`$ gives
 
 ```math
-I_E\ge cJ^{-2}b^{1-2z},\quad
-|I_P|\le CJ^{-1}b^{-z},\quad
-|I_{PE}|\le CJ^{-2}b^{-2z},\quad
-I_{EE}\le CJ^{-3}b^{1-3z},\quad
-|I_{PP}|\le CJ^{-1}b^{-z-1}.
+\begin{aligned}
+ I_E&\ge cJ^{-2}b^{1-2z}, &
+ |I_P|&\le CJ^{-1}b^{-z},\\
+ |I_{PE}|&\le CJ^{-2}b^{-2z}, &
+ I_{EE}&\le CJ^{-3}b^{1-3z},\\
+ |I_{PP}|&\le CJ^{-1}b^{-z-1}.
+\end{aligned}
 ```
 
 **(O13)**

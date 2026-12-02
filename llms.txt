@@ -24,12 +24,15 @@ Two distinguishable particles on the infinite one-dimensional lattice have dispe
 
 The limiting coincidence-velocity measure is the pushforward of Z(P)^2 dP/(2 pi) by E_d'(P). Here Z is the contact probability in the normalized relative bound state. The conserved bound-sector population instead involves one Z. At resonance the coincidence tail exponent is (4z - 1)/(1 - z), equal to 8 at z = 3/4. At each fixed stronger attraction the limiting velocity support is bounded. Define delta = J (Uc^(-1) - U^(-1)) > 0, where Uc is the rest-binding threshold. Near resonance, the global cutoff scales as J/delta and its near-cutoff coincidence weight as delta^((4z - 1)/(1 - z)).
 
+For slightly weaker attraction, epsilon = J (U^(-1) - Uc^(-1)) > 0. The pole exists for |P| > Pc and the exact limiting speed edge is the continuum slope at Pc, asymptotic to J z F_z(1)/epsilon. The absolute probability above a fixed fraction of the cutoff is of order epsilon^8 at z = 3/4. Its scaled coefficient decreases as the fifth power of the fractional distance to the cutoff. The lattice and long-time limits precede weakening the detuning and narrowing the velocity window.
+
 The resonant tail takes the infinite lattice first, then long time at fixed velocity, then high velocity. Finite-time spatial tails and unbounded limiting velocity support are different statements. The observation-time theorem gives a sufficient simultaneous regime for relative accuracy, with constants depending on the fixed exponent, cutoff fraction, and accuracy. The preparation-size statement concerns optimal fiberwise relative-support overlap rather than loading dynamics. Attribution is part of the scientific account.
 
 ## Authoritative reading route
 
 - [Reader entry point](https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/main/README.md): physical question, measurement, main results, and selected learning anchor.
 - [Tutorial bridge](https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/main/research/TUTORIAL_BRIDGE.md): one-source learning route from Economou's third edition; notation dictionary, worked lattice example, and source/detector accounting.
+- [Learning milestones](https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/main/research/MILESTONES.md): the background and project-specific sequence from Green's functions to both detuning regimes.
 - [Author account](https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/main/research/AUTHOR_ACCOUNT.md): physical explanation, precise claims, and closest predecessors.
 - [Results index](https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/main/research/RESULTS.md): complete result-to-proof map.
 - [Theorem](https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/main/research/THEOREM.md): local-source velocity law and relative preparation size.
@@ -37,6 +40,7 @@ The resonant tail takes the infinite lattice first, then long time at fixed velo
 - [Transport proof](https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/main/research/TRANSPORT_PROOF.md): continuum separation and the unconditional Z-squared measurement law.
 - [Threshold endpoint](https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/main/research/THRESHOLD_ENDPOINT.md): exact lattice-edge scaling.
 - [Detuning crossover](https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/main/research/DETUNING_CROSSOVER.md): global cutoff, probability crossover, rest residue, curvature, and effective mass.
+- [Weaker-attraction velocity edge](https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/main/research/SUBCRITICAL_TRANSPORT.md): displaced binding threshold, exact velocity cutoff, and absolute near-edge coincidence law.
 - [Finite-time certificate](https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/main/research/FINITE_TIME_CERTIFICATE.md): sharp deterministic-time event error in static spectral budgets.
 - [Joint observation time](https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/main/research/OBSERVATION_TIME.md): uniform integrated continuum decay and sufficient simultaneous time–detuning regime.
 - [Boundary resolvent](https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/main/research/BOUNDARY_RESOLVENT.md): cusp, smooth-maximum, and principal-value estimates.
@@ -44,7 +48,7 @@ The resonant tail takes the infinite lattice first, then long time at fixed velo
 - [Complete alternative proof](https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/main/research/ALTERNATIVE_TIME_PROOF.md): explicit spectral constants, uniform pointwise continuum estimate, and deterministic relative-error limit.
 - [Proof map](https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/main/research/PROOF_MAP.md): complete dependencies.
 - [Contribution and attribution](https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/main/research/CONTRIBUTION.md): established ingredients and measurement-specific results.
-- [Reproducibility](https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/main/REPRODUCIBILITY.md): 42 scientific groups, eight infrastructure checks, and source/report integrity.
+- [Reproducibility](https://github.com/GoGoKo699/Resonant-Dimer-Transport/blob/main/REPRODUCIBILITY.md): 46 scientific groups, eight infrastructure checks, and source/report integrity.
 
 ## Selected tutorial
 

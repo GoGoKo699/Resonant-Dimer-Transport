@@ -25,7 +25,7 @@ one-dimensional lattice. In units of lattice spacing and Planck's constant
 equal to one, both particles have dispersion
 
 ```math
-\epsilon_z(k)=J[2-2\cos k]^{z/2},\qquad J > 0,\quad \frac12 < z < 1.
+\epsilon_z(k)=J[2-2\cos k]^{z/2},\qquad J > 0,\quad \frac12 \lt z \lt 1.
 ```
 
 They attract only when their positions coincide, with potential
@@ -87,10 +87,12 @@ There is a unique $`c_z\in(0,1)`$ with $`F_z(c_z)=0`$. The microscopic spectral
 analysis gives
 
 ```math
-E_d(P)\sim Jc_z|P|^z,\quad
-E'_d(P)\sim Jzc_z\mathrm{sgn}(P)|P|^{z-1},\quad
-Z(P)\sim B_z|P|^{2z-1},\quad
+\begin{aligned}
+E_d(P)&\sim Jc_z|P|^z,\quad
+E'_d(P)\sim Jzc_z\mathrm{sgn}(P)|P|^{z-1},\\
+Z(P)&\sim B_z|P|^{2z-1},\quad
 B_z=\frac{J^2}{U_c^2F'_z(c_z)}.
+\end{aligned}
 ```
 
 For continuity points $`v>0`$, write
@@ -220,7 +222,7 @@ source and coincidence detection of the resulting relative state. Consequently,
 
 ```math
 W_b=\int\frac{dP}{2\pi}Z(P),\qquad
-\lim_{t\to\infty}\sum_j C_j(t)=W_c < W_b.
+\lim_{t\to\infty}\sum_j C_j(t)=W_c \lt W_b.
 ```
 
 The asymptotic coincidence mass is not the probability of occupying the bound
@@ -269,7 +271,7 @@ PR(P)\to a\quad\Longrightarrow\quad
 M_{R(P)}(P)\to\int_{-a}^{a}|\phi_z(y)|^2dy.
 ```
 
-For any fixed target overlap $`0<q<1`$, the minimum relative radius therefore
+For any fixed target overlap $`0 \lt q \lt 1`$, the minimum relative radius therefore
 obeys
 
 ```math
@@ -406,6 +408,12 @@ proves the exact-threshold scaling needed for the weaker-attraction threshold
 coefficient. The resonant root has $`c_z<1`$ and is unaffected by that endpoint
 correction. The [verification guide](../REPRODUCIBILITY.md) separates finite
 checks from these analytical limits.
+
+The [weaker-attraction proof](SUBCRITICAL_TRANSPORT.md) uses this exact
+threshold to find the speed edge of the position measurement. A bound
+branch exists only above a displaced momentum threshold. Its coincidence
+weight goes to zero near the largest limiting speed because both local
+overlaps vanish as the pole meets the continuum.
 
 ## Primary references
 

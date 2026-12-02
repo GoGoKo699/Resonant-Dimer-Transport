@@ -76,7 +76,7 @@ Translation invariance conserves total momentum $`P`$. Write the individual
 momenta as $`P/2+q`$ and $`P/2-q`$. Their free energies add:
 
 ```math
-\epsilon_z(k)=J[2-2\cos k]^{z/2},\qquad J > 0,\quad \frac12 < z < 1,
+\epsilon_z(k)=J[2-2\cos k]^{z/2},\qquad J > 0,\quad \frac12 \lt z \lt 1,
 \qquad
 A_P(q)=\epsilon_z(q+P/2)+\epsilon_z(q-P/2).
 ```
@@ -99,7 +99,7 @@ dispersion. The reduction and the fractional dispersion are specified here;
 they are not additional models taught by the book.
 
 For this exponent window the free lower edge is $`T_P=\epsilon_z(P)`$.
-A relative bound state means $`E_d(P;U)<T_P`$. At resonance and $`P\ne0`$
+A relative bound state means $`E_d(P;U) \lt T_P`$. At resonance and $`P\ne0`$
 its energy is positive relative to the global free minimum, while still
 below its own fiber continuum. These two energy comparisons are distinct.
 
@@ -127,12 +127,12 @@ Choose a real positive contact amplitude. Normalization and the pole equation
 then imply
 
 ```math
-\psi_P(q)=\frac1{\sqrt{I'_P(E_d)}[A_P(q)-E_d]},
-\qquad
-\psi_P(r=0)=\int\frac{dq}{2\pi}\psi_P(q)
-=\frac1{U\sqrt{I'_P(E_d)}},
-\qquad
-Z(P;U)=\frac1{U^2I'_P(E_d)}.
+\begin{aligned}
+\psi_P(q)&=\frac1{\sqrt{I'_P(E_d)}[A_P(q)-E_d]},\\
+\psi_P(r=0)&=\int\frac{dq}{2\pi}\psi_P(q)
+=\frac1{U\sqrt{I'_P(E_d)}},\\
+Z(P;U)&=\frac1{U^2I'_P(E_d)}.
+\end{aligned}
 ```
 
 This is also the contact diagonal of the eigenfunction residue described in
@@ -145,7 +145,7 @@ not identify that residue with $`Z`$.
 
 For this section only, replace the fractional dispersion by
 $`\epsilon_{\rm nn}(k)=2J(1-\cos k)`$. This is a separate ordinary lattice
-control, outside $`1/2<z<1`$; the fractional threshold formulas do not apply.
+control, outside $`1/2 \lt z \lt 1`$; the fractional threshold formulas do not apply.
 For $`-\pi\le P\le\pi`$, put $`a_P=4J\cos(P/2)\ge0`$. Then
 
 ```math
@@ -158,12 +158,12 @@ The integral follows from $`\tan(q/2)`$ substitution. Its pole condition and
 energy derivative immediately give
 
 ```math
-E_d^{\rm nn}(P)=4J-\sqrt{U^2+16J^2\cos^2(P/2)},
-\qquad
-Z^{\rm nn}(P)=\frac{U}{\sqrt{U^2+16J^2\cos^2(P/2)}},
-\qquad
+\begin{aligned}
+E_d^{\rm nn}(P)&=4J-\sqrt{U^2+16J^2\cos^2(P/2)},\\
+Z^{\rm nn}(P)&=\frac{U}{\sqrt{U^2+16J^2\cos^2(P/2)}},\\
 \partial_P E_d^{\rm nn}(P)
-=\frac{4J^2\sin P}{\sqrt{U^2+16J^2\cos^2(P/2)}}.
+&=\frac{4J^2\sin P}{\sqrt{U^2+16J^2\cos^2(P/2)}}.
+\end{aligned}
 ```
 
 For every $`U>0`$ the branch is below its continuum and has bounded velocity.
@@ -187,12 +187,12 @@ In each bound fiber both source and detector are
 $`\chi`$. The contact spectral amplitude is
 
 ```math
-c_P(t)=\langle\chi,e^{-ith_P}\chi\rangle
-=Z(P)e^{-itE_d(P)}+b_P(t),
-\qquad
-b_P(t)=\int e^{-itE}w_P(E)\,dE,
-\qquad
-w_P(E)=\frac{\rho_{0,P}(E)}{|1-U I_P(E+i0)|^2}.
+\begin{aligned}
+c_P(t)&=\langle\chi,e^{-ith_P}\chi\rangle
+=Z(P)e^{-itE_d(P)}+b_P(t),\\
+b_P(t)&=\int e^{-itE}w_P(E)\,dE,\\
+w_P(E)&=\frac{\rho_{0,P}(E)}{|1-U I_P(E+i0)|^2}.
+\end{aligned}
 ```
 
 The book's pole and continuum language motivates this decomposition. The
@@ -244,7 +244,7 @@ At $`U=U_c`$, subtract the rest loop and scale $`q=|P|x`$:
 ```math
 F_z(e)=\int_{\mathbb{R}}\frac{dx}{2\pi}
 \left[\frac1{|x+1/2|^z+|x-1/2|^z-e}-\frac1{2|x|^z}\right],
-\qquad F_z(c_z)=0,\quad 0 < c_z < 1.
+\qquad F_z(c_z)=0,\quad 0 \lt c_z \lt 1.
 ```
 
 The [spectral proof](SPECTRAL_PROOF.md) justifies the lattice limit and a
@@ -252,10 +252,12 @@ separate differentiated limit; it does not differentiate an unspecified
 energy remainder. Its conclusions are
 
 ```math
-E_d(P)\sim Jc_z|P|^z,\qquad
-E'_d(P)\sim Jzc_z\mathrm{sgn}(P)|P|^{z-1},\qquad
-Z(P)\sim B_z|P|^{2z-1},\qquad
+\begin{aligned}
+E_d(P)&\sim Jc_z|P|^z,\quad
+E'_d(P)\sim Jzc_z\mathrm{sgn}(P)|P|^{z-1},\\
+Z(P)&\sim B_z|P|^{2z-1},\quad
 B_z=\frac{J^2}{U_c^2F'_z(c_z)}.
+\end{aligned}
 ```
 
 Large velocity selects momenta of order $`(J/v)^{1/(1-z)}`$. Integrating
@@ -282,6 +284,7 @@ research ingredients are credited in the [contribution assessment](CONTRIBUTION.
 | Can the continuum edge be replaced by its leading approximation? | [Threshold endpoint](THRESHOLD_ENDPOINT.md): keep the exact lattice energy at the edge and dominate its cusp zeros before rescaling |
 | How does stronger attraction restore a finite cutoff? | [Detuning crossover](DETUNING_CROSSOVER.md): $`\delta=J(U_c^{-1}-U^{-1})`$, $`\rho=\delta^{1/(1-z)}`$; control all momenta to prove $`v_{\max}\sim JK_z/\delta`$ |
 | What probability accompanies that cutoff? | [Detuning crossover](DETUNING_CROSSOVER.md#2-crossover-theorem): the same two overlaps give near-cutoff weight of order $`\delta^{(4z-1)/(1-z)}`$ |
+| Where do the fastest dimers come from below the rest threshold? | [Subcritical transport](SUBCRITICAL_TRANSPORT.md): differentiate the gap from the exact continuum edge, and use the cusp residue to obtain the near-cutoff coincidence power |
 | How do rest residue and effective mass approach resonance? | [Explicit rest coefficients](DETUNING_CROSSOVER.md#explicit-rest-residue-and-curvature): a separate cusp-safe curvature integral gives $`Z(0)\asymp\rho^{2z-1}`$ and $`m_d\asymp J^{-1}\rho^{2-z}`$ |
 | How much relative support can prepare a fast state? | [Theorem, Section 4](THEOREM.md#4-scaled-relative-wavefunction-and-preparation-size): normalized wavefunction scaling and optimal restricted overlap; fixed capture requires radius of order $`1/\lvert P\rvert`$ |
 | How does edge structure affect continuum decay? | [Boundary resolvent](BOUNDARY_RESOLVENT.md): explicit cusp, smooth-maximum, and principal-value estimates; [observation time](OBSERVATION_TIME.md) also treats merging critical energies |
@@ -293,4 +296,4 @@ $`Jt\delta^7/\sqrt{\log(2/\delta)}\to\infty`$. This is not a necessary or
 optimal waiting-time law, and its constants do not provide a certified
 numerical operating window.
 
-[Author account](AUTHOR_ACCOUNT.md) · [Results](RESULTS.md) · [Proof map](PROOF_MAP.md)
+[Learning milestones](MILESTONES.md) · [Author account](AUTHOR_ACCOUNT.md) · [Results](RESULTS.md) · [Proof map](PROOF_MAP.md)

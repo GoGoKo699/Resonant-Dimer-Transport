@@ -2,7 +2,7 @@
 
 ## Statement and domain
 
-Fix $`J>0`$ and $`1/2<z<1`$. Write
+Fix $`J>0`$ and $`1/2 \lt z \lt 1`$. Write
 
 ```math
 \epsilon_z(k)=J|2\sin(k/2)|^z,\qquad
@@ -37,7 +37,7 @@ In contrast, the fixed-energy-ratio expansion in Section 4 of the
 **fixed $`e<1`$**. It must not be evaluated at $`e=1`$ on the lattice:
 
 ```math
-T_P=J|P|^z\left[1-\frac{zP^2}{24}+O(P^4)\right] < J|P|^z.
+T_P=J|P|^z\left[1-\frac{zP^2}{24}+O(P^4)\right] \lt J|P|^z.
 ```
 
 For sufficiently small nonzero $`P`$, the latter energy is inside the continuum.

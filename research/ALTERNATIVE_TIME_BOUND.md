@@ -8,7 +8,7 @@ Use the same local onsite source, unconditional sharp coincidence measurement, a
 
 ```math
 \delta=J(U_c^{-1}-U^{-1}) > 0,\qquad
-\alpha_z=\frac{4z-1}{1-z},\qquad \frac12 < z < 1.
+\alpha_z=\frac{4z-1}{1-z},\qquad \frac12 \lt z \lt 1.
 ```
 
 The alternative argument cuts out energy collars around the free-fiber critical values, bounds their mass, and integrates by parts on the regular complement. It gives a momentum-uniform pointwise estimate
@@ -51,6 +51,6 @@ python tools/verify_alternative_time.py --output-dir /absolute/new/path/outside/
 
 The runner records source hashes, verifies that the repository is unchanged,
 and retains the raw six-group report and log. The [reproduction guide](../REPRODUCIBILITY.md) includes this suite in the
-42 scientific groups.
+46 scientific groups.
 
 [Results index](RESULTS.md) · [Main finite-time result](OBSERVATION_TIME.md) · [Reproducibility](../REPRODUCIBILITY.md)

@@ -62,107 +62,121 @@
       "source_sha256": "c6f6e6d3e1c9b1afe3705187c39ee448eea666269ef88b7036747ca7d6279f19"
     },
     "research/ALTERNATIVE_TIME_BOUND.md": {
-      "bytes": 2631,
-      "change": "proof links",
-      "sha256": "63ce8e379651f428e5186004d93404779e31140d7345066a922164efa5ad246c",
+      "bytes": 2635,
+      "change": "complete verification count and GitHub inequality notation",
+      "sha256": "69e26033dfea0dc184d356dffed56d0621b5a5ff16490477afbc7d106c4bda4d",
       "source_path": "research/ALTERNATIVE_TIME_BOUND.md",
       "source_sha256": "f772ff72dd386b5495cf0bc5bada9d2a0469947cc44b0deac3f7968f686b8235"
     },
     "research/ALTERNATIVE_TIME_PROOF.md": {
-      "bytes": 18975,
-      "change": "rendering and links",
-      "sha256": "77d25e06c66293366c0b3733416c5509bf78f6d8cc3c142332035ea674b8868a",
+      "bytes": 19017,
+      "change": "rendering and links and GitHub inequality notation",
+      "sha256": "c189bac8d61790cc1f222de6f7cc63a689622df7796b67ce769d52f5a954b76e",
       "source_path": "archive/coarse-time-2026-10-10/research/FINITE_TIME.md",
       "source_sha256": "eca48b286976e8b1e5863db76163bc99b60f3a0fcd864bafd812787668261cd5"
     },
     "research/AUTHOR_ACCOUNT.md": {
-      "bytes": 19114,
-      "change": "none",
-      "sha256": "8a075962c03b91c6c467e9523b973e85d6104f7721f567217cccd65b908e68fd",
+      "bytes": 19493,
+      "change": "weaker-attraction proof and physical consequence and GitHub inequality notation and narrow-screen display layout",
+      "sha256": "28bd6125bc3a9f6225fcdac183b024d28187f9e120937c028a9ba773c1797b8a",
       "source_path": "research/AUTHOR_ACCOUNT.md",
       "source_sha256": "8a075962c03b91c6c467e9523b973e85d6104f7721f567217cccd65b908e68fd"
     },
     "research/BOUNDARY_RESOLVENT.md": {
-      "bytes": 12478,
-      "change": "none",
-      "sha256": "ba1fdaa75b922133455fb0a42f532b4c1a217d9e5e95400e1f256e85f2af30a5",
+      "bytes": 12510,
+      "change": "GitHub inequality notation",
+      "sha256": "03d882851b2ee1470e4afa219c3690fe80558feaae8793d348da71063fa0353f",
       "source_path": "research/BOUNDARY_RESOLVENT.md",
       "source_sha256": "ba1fdaa75b922133455fb0a42f532b4c1a217d9e5e95400e1f256e85f2af30a5"
     },
     "research/CONTRIBUTION.md": {
-      "bytes": 4252,
-      "change": "predecessor source-provenance link",
-      "sha256": "91bbfb9a9c76c13eb20e0d58aad3b6f54389ddd733c443cc352505f788e78520",
+      "bytes": 5129,
+      "change": "weaker-attraction transport and close-source comparison",
+      "sha256": "206ef59f26d62f671ccc5dda2b14f3fa533f4781876a1c27ec36472d20c7d8fc",
       "source_path": "research/CONTRIBUTION.md",
       "source_sha256": "f9a98b846fdcbd0c652f61a7cb30b3a6064c4761a9abca7e466dd81d49f7733d"
     },
     "research/DETUNING_CROSSOVER.md": {
-      "bytes": 19206,
-      "change": "none",
-      "sha256": "99d43a90e330a120523c02fc60b4f50838abc09eb1b4a1e3738a28436faa8017",
+      "bytes": 19236,
+      "change": "GitHub inequality notation",
+      "sha256": "a715f68360817b8a919fcff474046dc2c3f0d438874c5b84044dbebe0418aa70",
       "source_path": "research/DETUNING_CROSSOVER.md",
       "source_sha256": "99d43a90e330a120523c02fc60b4f50838abc09eb1b4a1e3738a28436faa8017"
     },
     "research/FINITE_TIME_CERTIFICATE.md": {
-      "bytes": 17046,
-      "change": "none",
-      "sha256": "8d26d823adc1004f067e8ceba353a6577bd9a80a9d857246859ee00eae82febc",
+      "bytes": 17088,
+      "change": "GitHub inequality notation",
+      "sha256": "de45cff7d11cfa3244d63279584465647dbc74f93d8b3d01d93ff3a04dbbc940",
       "source_path": "research/FINITE_TIME_CERTIFICATE.md",
       "source_sha256": "8d26d823adc1004f067e8ceba353a6577bd9a80a9d857246859ee00eae82febc"
     },
+    "research/MILESTONES.md": {
+      "bytes": 8057,
+      "change": "Economou learning sequence and project proof milestones",
+      "sha256": "f3fd4326aba1a2f07fec03229dcf1765fab6b9c92fc226c8a90feeeda4f20f66",
+      "source_path": "research/MILESTONES.md",
+      "source_sha256": "f3fd4326aba1a2f07fec03229dcf1765fab6b9c92fc226c8a90feeeda4f20f66"
+    },
     "research/OBSERVATION_TIME.md": {
-      "bytes": 21555,
-      "change": "none",
-      "sha256": "63e081f7f668bc0dcfc321073b4d5b784df0a0a78a921d7f5cd37601e91c025c",
+      "bytes": 21744,
+      "change": "GitHub inequality notation and narrow-screen display layout",
+      "sha256": "42c77998dc888b3d914c72b6762c356aef3d23cf374cb7a805b33912c3eae534",
       "source_path": "research/OBSERVATION_TIME.md",
       "source_sha256": "63e081f7f668bc0dcfc321073b4d5b784df0a0a78a921d7f5cd37601e91c025c"
     },
     "research/PROOF_MAP.md": {
-      "bytes": 2842,
-      "change": "none",
-      "sha256": "8dc80d18019ef568e68cfb27c32fbf8b880ae0bc98731b41554c159e3534de0e",
+      "bytes": 3198,
+      "change": "weaker-attraction proof dependencies",
+      "sha256": "7f9ae423613c7b3298dfe78604a785417844304b4fd0cbdcf1f756bc3cd76644",
       "source_path": "research/PROOF_MAP.md",
       "source_sha256": "8dc80d18019ef568e68cfb27c32fbf8b880ae0bc98731b41554c159e3534de0e"
     },
     "research/RESULTS.md": {
-      "bytes": 6597,
-      "change": "none",
-      "sha256": "18c75a764b5f7eb67f2a7d304c4ab71e80c0f5b0bcb46a1fdc3e004ead2f6e18",
+      "bytes": 6951,
+      "change": "weaker-attraction velocity and coincidence laws and GitHub inequality notation",
+      "sha256": "ddf323479e48717b59a57bf1f64de57a8e4cfa290363e86689a2f34d885520e7",
       "source_path": "research/RESULTS.md",
       "source_sha256": "18c75a764b5f7eb67f2a7d304c4ab71e80c0f5b0bcb46a1fdc3e004ead2f6e18"
     },
     "research/SPECTRAL_PROOF.md": {
-      "bytes": 19817,
-      "change": "none",
-      "sha256": "4ae5916cca5f93f62e34e75363e8c0214113bd0872b78fe7e972568d3d8ace41",
+      "bytes": 20070,
+      "change": "link from the inherited momentum window to the new global theorem and GitHub inequality notation",
+      "sha256": "20e3a1b826ac3026a3be6a70809722cbff7e6020f80b6db97838b6bbf06ab7a3",
       "source_path": "research/SPECTRAL_PROOF.md",
       "source_sha256": "4ae5916cca5f93f62e34e75363e8c0214113bd0872b78fe7e972568d3d8ace41"
     },
+    "research/SUBCRITICAL_TRANSPORT.md": {
+      "bytes": 15141,
+      "change": "weaker-attraction momentum threshold, exact velocity edge and coincidence law and GitHub inequality notation",
+      "sha256": "f9c6a0a2c4ba4a6c8e0d2293efd9bed5a968aebe1d2b4fad3dfa0732e1c172f3",
+      "source_path": "research/SUBCRITICAL_TRANSPORT.md",
+      "source_sha256": "855c402cd0c1a83c667d214d9e6ed64f74ba28a66808d03012498085e963a1d0"
+    },
     "research/THEOREM.md": {
-      "bytes": 13446,
-      "change": "none",
-      "sha256": "b9e60113022448ed54401b4245a0dbecca6ae093ea04d4bad61b439e8dad995b",
+      "bytes": 13624,
+      "change": "link to the weaker-attraction theorem and its domain and GitHub inequality notation",
+      "sha256": "2062957de2963892ba491921efd8cd3c9525c7158aac9c007ae1ead9490d96d1",
       "source_path": "research/THEOREM.md",
       "source_sha256": "b9e60113022448ed54401b4245a0dbecca6ae093ea04d4bad61b439e8dad995b"
     },
     "research/THRESHOLD_ENDPOINT.md": {
-      "bytes": 4714,
-      "change": "none",
-      "sha256": "2a4c3bcc1dfde9230bdd25651808c39a89076fcda54c61708ddd685abf53081d",
+      "bytes": 4724,
+      "change": "GitHub inequality notation",
+      "sha256": "e61895daa724868a27c379ca3ce3efe40cc6569ff3c46d67d34c2df2dba5e1ce",
       "source_path": "research/THRESHOLD_ENDPOINT.md",
       "source_sha256": "2a4c3bcc1dfde9230bdd25651808c39a89076fcda54c61708ddd685abf53081d"
     },
     "research/TRANSPORT_PROOF.md": {
-      "bytes": 15516,
-      "change": "none",
-      "sha256": "27d6215f77b2febf98cd44de26a3dbce21a548562b4f683fcec5bfb09bcecaff",
+      "bytes": 15540,
+      "change": "GitHub inequality notation",
+      "sha256": "287b1985ae3b87757dc3bdae55dc25589025714feb1097a0b1560da679486c5c",
       "source_path": "research/TRANSPORT_PROOF.md",
       "source_sha256": "27d6215f77b2febf98cd44de26a3dbce21a548562b4f683fcec5bfb09bcecaff"
     },
     "research/TUTORIAL_BRIDGE.md": {
-      "bytes": 13882,
-      "change": "none",
-      "sha256": "4cd37ea834a909ff55d4a518dfb9c79b7cf64981c14d3ed40d5f42d045e1f29b",
+      "bytes": 14280,
+      "change": "weaker-attraction extension and milestone map and GitHub inequality notation and narrow-screen display layout",
+      "sha256": "03d8f0881f7a4134b3feb898128e60827e1e80f07b844240dab7c63c67673062",
       "source_path": "research/TUTORIAL_BRIDGE.md",
       "source_sha256": "4cd37ea834a909ff55d4a518dfb9c79b7cf64981c14d3ed40d5f42d045e1f29b"
     },
@@ -210,8 +224,8 @@
     },
     "tools/check_repository.py": {
       "bytes": 3842,
-      "change": "verification orchestration",
-      "sha256": "e5da927ef65adf8dc7abf92745b67b967c5dc8a10b6f61911def92fe0fc746f9",
+      "change": "research page count includes the weaker-attraction proof and milestone map",
+      "sha256": "63daa7a31becf3e273f9c6846a7832b7dc4f883a5a62391c5c658c65ddc81c9d",
       "source_path": "tools/check_repository.py",
       "source_sha256": "a08965054092cebd53dc400db86984b0f4a0293c02973277122b03e302de3b5a"
     },
@@ -235,6 +249,13 @@
       "sha256": "103d887081e3fa9b42e6672fcf52dd7731ee0161a44c0b8f10d0e563244be82c",
       "source_path": "archive/review-2026-10-10/prior/prior/check_pilot.py",
       "source_sha256": "635d626d72cc101d623c6e2502e2f3fa8b17cff1da8a8282592357f550cadc0b"
+    },
+    "tools/check_subcritical.py": {
+      "bytes": 10373,
+      "change": "independent weaker-attraction scientific diagnostics",
+      "sha256": "a37f49d0734057a9b12dc795f88fb48d5ff66168a812fd453775d09c04f4c763",
+      "source_path": "tools/check_subcritical.py",
+      "source_sha256": "a37f49d0734057a9b12dc795f88fb48d5ff66168a812fd453775d09c04f4c763"
     },
     "tools/check_transport.py": {
       "bytes": 11016,
@@ -302,16 +323,17 @@
   },
   "license_sha256": "a92600540b1ab7a18301e2632a29334b3df227ad836e88df9967d69e3c86db66",
   "preservation": {
-    "assertions_and_tolerances": "Unchanged in all 42 scientific groups.",
+    "assertions_and_tolerances": "All 42 inherited scientific groups are unchanged. Four subcritical groups have a separate report.",
     "canonical_report_bytes": "Unchanged.",
-    "existing_research_math": "Unchanged; the complete alternative proof has rendering-only changes.",
+    "existing_research_math": "Inherited mathematical claims are preserved. Equivalent inequality notation supports GitHub rendering. The weaker-attraction proof adds a new regime.",
     "figure_payload": "All scientific data and SVG bytes unchanged; only JSON source paths/hashes updated.",
-    "scientific_function_bodies": "Unchanged; only import paths, proof references, and source inventory paths move."
+    "scientific_function_bodies": "Inherited scientific routines are unchanged. The subcritical checker reuses the scalar routines."
   },
   "report_provenance": "Historical source-path strings inside canonical reports are retained verbatim; active file paths are recorded here.",
   "repository": "GoGoKo699/Resonant-Dimer-Transport",
   "scientific_reconciliations": {
     "research/SPECTRAL_PROOF.md": "research/THRESHOLD_ENDPOINT.md: exact lattice-edge threshold",
+    "research/SUBCRITICAL_TRANSPORT.md": "Weaker-attraction microscopic threshold derivative, sharp velocity edge, and unconditional near-edge coincidence law.",
     "research/THEOREM.md": "research/OBSERVATION_TIME.md: momentum-integrated continuum rate",
     "research/TRANSPORT_PROOF.md": "research/OBSERVATION_TIME.md: momentum-integrated continuum rate"
   },
