@@ -51,6 +51,6 @@ python tools/verify_alternative_time.py --output-dir /absolute/new/path/outside/
 
 The runner records source hashes, verifies that the repository is unchanged,
 and retains the raw six-group report and log. The [reproduction guide](../REPRODUCIBILITY.md) includes this suite in the
-42 scientific groups.
+46 scientific groups.
 
 [Results index](RESULTS.md) · [Main finite-time result](OBSERVATION_TIME.md) · [Reproducibility](../REPRODUCIBILITY.md)

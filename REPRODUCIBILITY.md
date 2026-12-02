@@ -9,10 +9,11 @@ python -m pip install -r requirements.txt
 python tools/verify.py --output-dir /absolute/new/path/main-results
 python tools/verify_alternative_time.py --output-dir /absolute/new/path/alternative-results
 python tools/check_rest_crossover.py --output /absolute/new/path/rest-crossover.json
+python tools/check_subcritical.py --output /absolute/new/path/subcritical.json
 ```
 
 Each output path must be new and outside the repository. The complete run
-contains **42 scientific groups and eight infrastructure checks**:
+contains **46 scientific groups and eight infrastructure checks**:
 
 | Suite | Groups | Script and evidence |
 |---|---:|---|
@@ -23,12 +24,13 @@ contains **42 scientific groups and eight infrastructure checks**:
 | Joint observation-time regime | 5 | `tools/check_observation_time.py`; `observation_time.json` and log. |
 | Conservative alternative time estimate | 6 | `tools/verify_alternative_time.py`; `alternative.json`, log, and separate `verification.json`. |
 | Rest residue and curvature | 3 | `tools/check_rest_crossover.py`; the requested JSON report. |
+| Weaker-attraction merger, velocity and near-edge probability | 4 | `tools/check_subcritical.py`; the requested JSON report. |
 | Source integrity, proof formatting, links, license, workflow, and scope | 8 | `tools/check_repository.py`, run by the main wrapper; `infrastructure.json` and log. |
 
 The main wrapper covers 33 scientific groups and the eight infrastructure
 checks. Its `verification.json` records the exact Git commit and index tree,
 source hashes, assertions, and all three canonical-report comparisons.
-The alternative and rest suites have separate receipts.
+The alternative, rest and subcritical suites have separate receipts.
 
 ## What the scientific checks verify
 
@@ -77,6 +79,19 @@ convergence. Quadrature errors and finite grids are numerical evidence;
 rigorous asymptotic statements follow from the linked proofs. In particular,
 a waiting-time prescription requires rigorous bounds on its constants.
 
+### Subcritical momentum and weight checks
+
+The subcritical suite checks the two-cusp coefficient, the continuum pole
+and velocity profile, and the near-edge coincidence probability at exponents
+on both sides of $`z=2/3`$ and at the transition. It integrates the
+$`D_-(k)^{-2}`$ weight using Gauss–Jacobi quadrature in scaled energy.
+The lattice checks bracket the pole-free region, compare velocity with
+the exact continuum slope near merger, and track energy, residue, and
+velocity under detuning refinement. Lattice velocities are independently
+estimated by central differences of the pole energy. The
+[proof](research/SUBCRITICAL_TRANSPORT.md) gives the global and asymptotic
+statements.
+
 ## Coincidence-tail figure
 
 The [figure](figures/coincidence_tail.svg) evaluates the actual lattice
@@ -109,7 +124,7 @@ python tools/plot_coincidence.py --from-data figures/coincidence_tail.json --out
 
 The figure takes the infinite lattice followed by long time at each fixed
 coupling and velocity threshold. Its diagnostics run separately from the
-42 scientific groups.
+46 scientific groups.
 
 ## Source and report integrity
 

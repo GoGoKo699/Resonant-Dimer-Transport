@@ -31,6 +31,14 @@
     {
       "locator": "Domínguez-Castro author preprint v1, Section 4 Eqs. (5)–(6), Figure 2 P=0 caption",
       "url": "https://www.preprints.org/manuscript/202305.0384"
+    },
+    {
+      "locator": "Huo and Zhang, two-body scattering section and contact-interaction benchmark Eq. (9)",
+      "url": "https://arxiv.org/abs/2610.16126"
+    },
+    {
+      "locator": "Yao, Sun and Feng, homogeneous chain, dynamical scaling, Figs. 2–3 and Appendix A",
+      "url": "https://arxiv.org/abs/2611.36025"
     }
   ]
 }

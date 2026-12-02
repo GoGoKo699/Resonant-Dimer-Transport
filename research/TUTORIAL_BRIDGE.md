@@ -282,6 +282,7 @@ research ingredients are credited in the [contribution assessment](CONTRIBUTION.
 | Can the continuum edge be replaced by its leading approximation? | [Threshold endpoint](THRESHOLD_ENDPOINT.md): keep the exact lattice energy at the edge and dominate its cusp zeros before rescaling |
 | How does stronger attraction restore a finite cutoff? | [Detuning crossover](DETUNING_CROSSOVER.md): $`\delta=J(U_c^{-1}-U^{-1})`$, $`\rho=\delta^{1/(1-z)}`$; control all momenta to prove $`v_{\max}\sim JK_z/\delta`$ |
 | What probability accompanies that cutoff? | [Detuning crossover](DETUNING_CROSSOVER.md#2-crossover-theorem): the same two overlaps give near-cutoff weight of order $`\delta^{(4z-1)/(1-z)}`$ |
+| Where do the fastest dimers come from below the rest threshold? | [Subcritical transport](SUBCRITICAL_TRANSPORT.md): differentiate the gap from the exact continuum edge, and use the cusp residue to obtain the near-cutoff coincidence power |
 | How do rest residue and effective mass approach resonance? | [Explicit rest coefficients](DETUNING_CROSSOVER.md#explicit-rest-residue-and-curvature): a separate cusp-safe curvature integral gives $`Z(0)\asymp\rho^{2z-1}`$ and $`m_d\asymp J^{-1}\rho^{2-z}`$ |
 | How much relative support can prepare a fast state? | [Theorem, Section 4](THEOREM.md#4-scaled-relative-wavefunction-and-preparation-size): normalized wavefunction scaling and optimal restricted overlap; fixed capture requires radius of order $`1/\lvert P\rvert`$ |
 | How does edge structure affect continuum decay? | [Boundary resolvent](BOUNDARY_RESOLVENT.md): explicit cusp, smooth-maximum, and principal-value estimates; [observation time](OBSERVATION_TIME.md) also treats merging critical energies |
@@ -293,4 +294,4 @@ $`Jt\delta^7/\sqrt{\log(2/\delta)}\to\infty`$. This is not a necessary or
 optimal waiting-time law, and its constants do not provide a certified
 numerical operating window.
 
-[Author account](AUTHOR_ACCOUNT.md) · [Results](RESULTS.md) · [Proof map](PROOF_MAP.md)
+[Learning milestones](MILESTONES.md) · [Author account](AUTHOR_ACCOUNT.md) · [Results](RESULTS.md) · [Proof map](PROOF_MAP.md)

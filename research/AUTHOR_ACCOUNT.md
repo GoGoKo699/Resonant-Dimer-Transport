@@ -407,6 +407,12 @@ coefficient. The resonant root has $`c_z<1`$ and is unaffected by that endpoint
 correction. The [verification guide](../REPRODUCIBILITY.md) separates finite
 checks from these analytical limits.
 
+The [weaker-attraction proof](SUBCRITICAL_TRANSPORT.md) uses this exact
+threshold to find the speed edge of the position measurement. A bound
+branch exists only above a displaced momentum threshold. Its coincidence
+weight goes to zero near the largest limiting speed because both local
+overlaps vanish as the pole meets the continuum.
+
 ## Primary references
 
 [1] N. Sun, L. Feng, and P. Zhang, *Efimov effect in long-range quantum spin

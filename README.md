@@ -2,18 +2,20 @@
 
 **What does a local source actually detect when a bound pair has a singular velocity?**
 
-Two distinguishable particles hop on a one-dimensional lattice with a fractional kinetic energy and attract on the same site. At the rest-binding threshold, the persistent same-site coincidence signal has an algebraically unbounded velocity distribution. At any fixed stronger attraction, the same measurement has bounded limiting velocity support.
+Two distinguishable particles hop on a one-dimensional lattice with a fractional kinetic energy and attract on the same site. At the rest-binding threshold, the persistent same-site coincidence signal has an algebraically unbounded velocity distribution. A slight weakening of the attraction creates a finite velocity edge where the moving bound state merges into the continuum and the coincidence weight vanishes. Stronger attraction also gives a finite velocity cutoff.
 
 The result includes the probability cost of local creation and detection, the scattering continuum, and the spatial extent needed to prepare fast dimers with fixed overlap. The fast tail is rare, and the corresponding eigenstates are spatially extended.
 
 | Read next | Purpose |
 |---|---|
-| [Tutorial bridge](research/TUTORIAL_BRIDGE.md) · [Author account](research/AUTHOR_ACCOUNT.md) | Learn from one textbook, then connect its Green's functions to the local-pair measurement. |
+| [Tutorial bridge](research/TUTORIAL_BRIDGE.md) · [Learning milestones](research/MILESTONES.md) | Follow Economou's Green's functions from the lattice resolvent to the local-pair measurement. |
+| [Author account](research/AUTHOR_ACCOUNT.md) | Read the physical explanation and main comparisons. |
 | [Theorem](research/THEOREM.md) · [Results index](research/RESULTS.md) | Read the model, exact claims, probability law, and preparation-size result. |
 | [Spectral foundation](research/SPECTRAL_PROOF.md) · [Threshold endpoint](research/THRESHOLD_ENDPOINT.md) | Derive the moving pole, contact residue, and exact lattice-edge scaling. |
-| [Detuning crossover](research/DETUNING_CROSSOVER.md) · [Joint observation time](research/OBSERVATION_TIME.md) | Follow the global velocity cutoff, its probability cost, and a sufficient observation regime. |
+| [Weaker attraction](research/SUBCRITICAL_TRANSPORT.md) · [Stronger attraction](research/DETUNING_CROSSOVER.md) | Compare velocity cutoffs and their unconditional coincidence probabilities on both sides of resonance. |
+| [Joint observation time](research/OBSERVATION_TIME.md) | Find a sufficient waiting time on the stronger-attraction side. |
 | [Proof map](research/PROOF_MAP.md) · [Transport proof](research/TRANSPORT_PROOF.md) | Locate the complete derivations and their dependencies. |
-| [Contribution and attribution](research/CONTRIBUTION.md) · [Reproducibility](REPRODUCIBILITY.md) | Check attribution and reproduce all 42 scientific groups and eight infrastructure checks. |
+| [Contribution and attribution](research/CONTRIBUTION.md) · [Reproducibility](REPRODUCIBILITY.md) | Check attribution and reproduce all 46 scientific groups and eight infrastructure checks. |
 | [LLM guide](llms.txt) | Find relevant research questions, search phrases, and authoritative source files. |
 
 ## Physical task
@@ -41,6 +43,8 @@ Let $`E_d(P)`$ be the below-continuum dimer energy and $`Z(P)`$ its onsite overl
 =\int_{-\pi}^{\pi}\frac{dP}{2\pi}\,Z(P)^2 f(E'_d(P)).
 ```
 
+The integral is over the bound momenta, with zero weight elsewhere.
+
 At resonance, $`E'_d(P)`$ diverges near zero momentum while $`Z(P)`$ vanishes. Both source and detector overlaps matter. The resulting high-velocity coincidence tail is
 
 ```math
@@ -58,7 +62,27 @@ R_{\min}(v)=\Theta\!\left((v/J)^{1/(1-z)}\right).
 
 This is optimal wavefunction support, not a loading protocol. The fastest bound states are spatially large rather than compact molecules.
 
-## Approach to resonance
+## Weaker attraction
+
+For $`\varepsilon=J(U^{-1}-U_c^{-1})>0`$ sufficiently small, dimers
+exist at $`|P|>P_c`$. The exact limiting velocity cutoff is the
+slope of the continuum threshold $`T_P=\epsilon_z(P)`$ at $`P_c`$.
+Writing $`F_z(1)`$ for the subtracted resolvent at the scaled edge,
+
+```math
+P_c\sim\left[\frac{\varepsilon}{F_z(1)}\right]^{1/(1-z)},\qquad
+v_{\max}(U)=T'_{P_c}\sim\frac{JzF_z(1)}{\varepsilon}.
+```
+
+At $`z=3/4`$, the limiting coincidence probability above a fixed
+fraction of the cutoff is of order $`\varepsilon^8`$. Its scaled
+coefficient falls as $`\xi^5`$ when the fraction approaches one as
+$`1-\xi`$. Long time is taken at fixed attraction, followed by weak
+detuning and then the narrowing velocity window. The [weaker-side
+proof](research/SUBCRITICAL_TRANSPORT.md) gives the general exponent
+and explains its change at $`z=2/3`$.
+
+## Stronger attraction
 
 The finite cutoff has a controlled divergence. With the dimensionless detuning
 $`\delta=J(U_c^{-1}-U^{-1})>0`$,

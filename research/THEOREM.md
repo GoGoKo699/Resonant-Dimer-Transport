@@ -26,6 +26,8 @@ U_c=2^{1+z}J\sqrt\pi\,
 ```
 
 The primary claims below compare exactly $`U=U_c`$ with every fixed $`U>U_c`$, within the same source, detector and hopping model. They concern the infinite lattice followed by long time, with finite-time accuracy controlled separately in the [finite-time certificate](FINITE_TIME_CERTIFICATE.md).
+The [weaker-attraction theorem](SUBCRITICAL_TRANSPORT.md) treats
+$`U<U_c`$ close to the rest threshold, using the same physical experiment.
 
 ## 2. Spectral inputs
 

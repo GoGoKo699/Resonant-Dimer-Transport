@@ -13,6 +13,8 @@ The reading order follows the logical dependencies of the local-source transport
 | Moving bound state at the rest threshold | [Spectral foundation, Section 3](SPECTRAL_PROOF.md) |
 | Fractional dispersion, separately differentiated velocity, residue | [Spectral foundation, Sections 4–6](SPECTRAL_PROOF.md) |
 | Exact-threshold scaling and the endpoint domain | [Endpoint lemma](THRESHOLD_ENDPOINT.md) |
+| Weaker-attraction pole domain and derivative at the exact lattice edge | [Subcritical theorem, Sections 2–3](SUBCRITICAL_TRANSPORT.md#2-threshold-and-its-derivative) |
+| Weaker-attraction sharp velocity support and unconditional edge power | [Subcritical theorem, Sections 3–4](SUBCRITICAL_TRANSPORT.md#3-cusp-asymptotics-and-the-maximum-velocity) |
 | Detuning profile, global velocity cutoff, and maximizing momentum scale | [Detuning theorem, Sections 2–5](DETUNING_CROSSOVER.md) |
 | Unconditional probability crossover and its resonance matching | [Detuning theorem, Section 6](DETUNING_CROSSOVER.md) |
 | Explicit rest residue, curvature, and effective-mass crossover | [Detuning theorem, rest coefficients](DETUNING_CROSSOVER.md#explicit-rest-residue-and-curvature) |

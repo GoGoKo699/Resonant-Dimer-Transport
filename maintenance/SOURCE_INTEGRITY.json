@@ -63,8 +63,8 @@
     },
     "research/ALTERNATIVE_TIME_BOUND.md": {
       "bytes": 2631,
-      "change": "proof links",
-      "sha256": "63ce8e379651f428e5186004d93404779e31140d7345066a922164efa5ad246c",
+      "change": "complete verification count",
+      "sha256": "4aa1228b4cdd89480a0e75068cfc201caf5d2571994c947308b6f4ace0bec132",
       "source_path": "research/ALTERNATIVE_TIME_BOUND.md",
       "source_sha256": "f772ff72dd386b5495cf0bc5bada9d2a0469947cc44b0deac3f7968f686b8235"
     },
@@ -76,9 +76,9 @@
       "source_sha256": "eca48b286976e8b1e5863db76163bc99b60f3a0fcd864bafd812787668261cd5"
     },
     "research/AUTHOR_ACCOUNT.md": {
-      "bytes": 19114,
-      "change": "none",
-      "sha256": "8a075962c03b91c6c467e9523b973e85d6104f7721f567217cccd65b908e68fd",
+      "bytes": 19450,
+      "change": "weaker-attraction proof and physical consequence",
+      "sha256": "79d98069be908676f9a943e36f16d48869f1d3ddc85509cb457c85abcc100437",
       "source_path": "research/AUTHOR_ACCOUNT.md",
       "source_sha256": "8a075962c03b91c6c467e9523b973e85d6104f7721f567217cccd65b908e68fd"
     },
@@ -90,9 +90,9 @@
       "source_sha256": "ba1fdaa75b922133455fb0a42f532b4c1a217d9e5e95400e1f256e85f2af30a5"
     },
     "research/CONTRIBUTION.md": {
-      "bytes": 4252,
-      "change": "predecessor source-provenance link",
-      "sha256": "91bbfb9a9c76c13eb20e0d58aad3b6f54389ddd733c443cc352505f788e78520",
+      "bytes": 5129,
+      "change": "weaker-attraction transport and close-source comparison",
+      "sha256": "206ef59f26d62f671ccc5dda2b14f3fa533f4781876a1c27ec36472d20c7d8fc",
       "source_path": "research/CONTRIBUTION.md",
       "source_sha256": "f9a98b846fdcbd0c652f61a7cb30b3a6064c4761a9abca7e466dd81d49f7733d"
     },
@@ -110,6 +110,13 @@
       "source_path": "research/FINITE_TIME_CERTIFICATE.md",
       "source_sha256": "8d26d823adc1004f067e8ceba353a6577bd9a80a9d857246859ee00eae82febc"
     },
+    "research/MILESTONES.md": {
+      "bytes": 8057,
+      "change": "Economou learning sequence and project proof milestones",
+      "sha256": "f3fd4326aba1a2f07fec03229dcf1765fab6b9c92fc226c8a90feeeda4f20f66",
+      "source_path": "research/MILESTONES.md",
+      "source_sha256": "f3fd4326aba1a2f07fec03229dcf1765fab6b9c92fc226c8a90feeeda4f20f66"
+    },
     "research/OBSERVATION_TIME.md": {
       "bytes": 21555,
       "change": "none",
@@ -118,30 +125,37 @@
       "source_sha256": "63e081f7f668bc0dcfc321073b4d5b784df0a0a78a921d7f5cd37601e91c025c"
     },
     "research/PROOF_MAP.md": {
-      "bytes": 2842,
-      "change": "none",
-      "sha256": "8dc80d18019ef568e68cfb27c32fbf8b880ae0bc98731b41554c159e3534de0e",
+      "bytes": 3198,
+      "change": "weaker-attraction proof dependencies",
+      "sha256": "7f9ae423613c7b3298dfe78604a785417844304b4fd0cbdcf1f756bc3cd76644",
       "source_path": "research/PROOF_MAP.md",
       "source_sha256": "8dc80d18019ef568e68cfb27c32fbf8b880ae0bc98731b41554c159e3534de0e"
     },
     "research/RESULTS.md": {
-      "bytes": 6597,
-      "change": "none",
-      "sha256": "18c75a764b5f7eb67f2a7d304c4ab71e80c0f5b0bcb46a1fdc3e004ead2f6e18",
+      "bytes": 6939,
+      "change": "weaker-attraction velocity and coincidence laws",
+      "sha256": "6e13b6cf84c00d1747fd577564a35d2da4b22282dd0c5876b8cbd92c93666712",
       "source_path": "research/RESULTS.md",
       "source_sha256": "18c75a764b5f7eb67f2a7d304c4ab71e80c0f5b0bcb46a1fdc3e004ead2f6e18"
     },
     "research/SPECTRAL_PROOF.md": {
-      "bytes": 19817,
-      "change": "none",
-      "sha256": "4ae5916cca5f93f62e34e75363e8c0214113bd0872b78fe7e972568d3d8ace41",
+      "bytes": 20049,
+      "change": "link from the inherited momentum window to the new global theorem",
+      "sha256": "f3dfef53b898f23c2e289dbeb59fa556fda1aedb5705e979e7f69a06298583ef",
       "source_path": "research/SPECTRAL_PROOF.md",
       "source_sha256": "4ae5916cca5f93f62e34e75363e8c0214113bd0872b78fe7e972568d3d8ace41"
     },
+    "research/SUBCRITICAL_TRANSPORT.md": {
+      "bytes": 15130,
+      "change": "weaker-attraction momentum threshold, exact velocity edge and coincidence law",
+      "sha256": "855c402cd0c1a83c667d214d9e6ed64f74ba28a66808d03012498085e963a1d0",
+      "source_path": "research/SUBCRITICAL_TRANSPORT.md",
+      "source_sha256": "855c402cd0c1a83c667d214d9e6ed64f74ba28a66808d03012498085e963a1d0"
+    },
     "research/THEOREM.md": {
-      "bytes": 13446,
-      "change": "none",
-      "sha256": "b9e60113022448ed54401b4245a0dbecca6ae093ea04d4bad61b439e8dad995b",
+      "bytes": 13586,
+      "change": "link to the weaker-attraction theorem and its domain",
+      "sha256": "55f39d19ce6c0953f7aab601e13d62b25d9aaad29aca96634bdc7763e34cabf0",
       "source_path": "research/THEOREM.md",
       "source_sha256": "b9e60113022448ed54401b4245a0dbecca6ae093ea04d4bad61b439e8dad995b"
     },
@@ -160,9 +174,9 @@
       "source_sha256": "27d6215f77b2febf98cd44de26a3dbce21a548562b4f683fcec5bfb09bcecaff"
     },
     "research/TUTORIAL_BRIDGE.md": {
-      "bytes": 13882,
-      "change": "none",
-      "sha256": "4cd37ea834a909ff55d4a518dfb9c79b7cf64981c14d3ed40d5f42d045e1f29b",
+      "bytes": 14165,
+      "change": "weaker-attraction extension and milestone map",
+      "sha256": "3f2c8b1dbcbaa0f5c95db27dedb99152a008ef467cfc4a9c6b29d59b83ca941b",
       "source_path": "research/TUTORIAL_BRIDGE.md",
       "source_sha256": "4cd37ea834a909ff55d4a518dfb9c79b7cf64981c14d3ed40d5f42d045e1f29b"
     },
@@ -236,6 +250,13 @@
       "source_path": "archive/review-2026-10-10/prior/prior/check_pilot.py",
       "source_sha256": "635d626d72cc101d623c6e2502e2f3fa8b17cff1da8a8282592357f550cadc0b"
     },
+    "tools/check_subcritical.py": {
+      "bytes": 10373,
+      "change": "independent weaker-attraction scientific diagnostics",
+      "sha256": "a37f49d0734057a9b12dc795f88fb48d5ff66168a812fd453775d09c04f4c763",
+      "source_path": "tools/check_subcritical.py",
+      "source_sha256": "a37f49d0734057a9b12dc795f88fb48d5ff66168a812fd453775d09c04f4c763"
+    },
     "tools/check_transport.py": {
       "bytes": 11016,
       "change": "import paths and proof references",
@@ -302,16 +323,17 @@
   },
   "license_sha256": "a92600540b1ab7a18301e2632a29334b3df227ad836e88df9967d69e3c86db66",
   "preservation": {
-    "assertions_and_tolerances": "Unchanged in all 42 scientific groups.",
+    "assertions_and_tolerances": "All 42 inherited scientific groups are unchanged. Four subcritical groups have a separate report.",
     "canonical_report_bytes": "Unchanged.",
-    "existing_research_math": "Unchanged; the complete alternative proof has rendering-only changes.",
+    "existing_research_math": "Inherited mathematical claims are preserved. The weaker-attraction proof adds a new regime.",
     "figure_payload": "All scientific data and SVG bytes unchanged; only JSON source paths/hashes updated.",
-    "scientific_function_bodies": "Unchanged; only import paths, proof references, and source inventory paths move."
+    "scientific_function_bodies": "Inherited scientific routines are unchanged. The subcritical checker reuses the scalar routines."
   },
   "report_provenance": "Historical source-path strings inside canonical reports are retained verbatim; active file paths are recorded here.",
   "repository": "GoGoKo699/Resonant-Dimer-Transport",
   "scientific_reconciliations": {
     "research/SPECTRAL_PROOF.md": "research/THRESHOLD_ENDPOINT.md: exact lattice-edge threshold",
+    "research/SUBCRITICAL_TRANSPORT.md": "Weaker-attraction microscopic threshold derivative, sharp velocity edge, and unconditional near-edge coincidence law.",
     "research/THEOREM.md": "research/OBSERVATION_TIME.md: momentum-integrated continuum rate",
     "research/TRANSPORT_PROOF.md": "research/OBSERVATION_TIME.md: momentum-integrated continuum rate"
   },

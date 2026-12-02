@@ -11,6 +11,11 @@ The scaled relative wavefunction quantifies the source support required for
 fixed overlap, while the finite-time proofs control the sharp event at a
 deterministic observation time.
 
+On the weaker-attraction side, the [velocity-edge law](SUBCRITICAL_TRANSPORT.md)
+identifies the global velocity maximum with the slope of the continuum at
+the displaced binding threshold. The vanishing residue changes how much
+unconditional coincidence probability is available near that speed.
+
 ## Established ingredients
 
 | Source | Ingredient and relevant model |
@@ -19,6 +24,8 @@ deterministic observation time.
 | [Albeverio, Lakaev, Makarov, and Muminov](https://arxiv.org/abs/math-ph/0501013) | Theorem 5.4 establishes motion-induced lattice binding under smooth three-dimensional positivity-preserving hypotheses. Section 3 of the spectral foundation gives the explicit one-dimensional fractional-cusp proof. |
 | [Ciaurri, Roncal, Stinga, Torrea, and Varona](https://arxiv.org/abs/1608.08913) | The fractional discrete Laplacian, its exact hopping kernel, and long-distance power law are established model ingredients. |
 | [Domínguez-Castro](https://www.mdpi.com/2218-2004/11/8/110) | The two-species power-law hopping model with onsite interaction includes a total-momentum scattering equation and disappearance of attractive rest dimers. |
+| [Huo and Zhang](https://arxiv.org/abs/2610.16126) | The zero-total-momentum scattering expansion near resonance agrees with contact theory for an extended attraction. Their observable is the scattering amplitude and their bound spectra include the three-magnon sector. |
+| [Yao, Sun and Feng](https://arxiv.org/abs/2611.36025) | Rescaled low-energy packets exhibit resonant dynamical scaling in relative-motion and one-body density profiles. The subcritical edge here concerns a fixed onsite preparation and the absolute coincidence tail over all pair momenta after long time. |
 | [Kranzl and collaborators](https://arxiv.org/html/2212.03899v2) | Local neighboring-magnon preparation and nearby-pair position measurements distinguish bound and scattering propagation. Their selected repulsive hard-core branch has finite velocity in a different interaction and exponent regime. |
 | [Fukuhara and collaborators](https://arxiv.org/pdf/1305.6598) | Local two-spin preparation and position correlations resolve free and bound motion in the short-range Heisenberg chain. |
 | [Frymark and Liaw](https://arxiv.org/pdf/1904.09833) | The Aronszajn–Krein resolvent identity, point-mass weights, and continuous densities provide the rank-one spectral formulas. |

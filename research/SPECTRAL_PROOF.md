@@ -309,6 +309,10 @@ In a joint weak-detuning limit, set $`h=J(U^{-1}-U_c^{-1})/\lvert P\rvert^{1-z}\
 
 A finite control with $`z=.75`$ and $`U=.7U_c`$ has no below-band contact state at $`P=.0001`$, but has one at $`P=.1`$. The momentum-dependent availability of binding itself is not a new general observation [ALMM, K23].
 
+The [weaker-attraction theorem](SUBCRITICAL_TRANSPORT.md) proves the unique
+displaced lattice threshold for sufficiently small detuning, and carries the
+pole merger into an exact velocity edge and an unconditional coincidence law.
+
 ## 9. Relationship to established work
 
 ### [SFZ] Finite-momentum pole equation

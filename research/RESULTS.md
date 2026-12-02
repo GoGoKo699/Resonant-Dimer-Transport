@@ -25,6 +25,7 @@ primary references.
 | Resonance contrast | The resonant limiting coincidence tail has exponent $`(4z-1)/(1-z)`$. At each fixed $`U>U_c`$, limiting velocities have bounded support. | [Transport proof](TRANSPORT_PROOF.md), [spectral foundation](SPECTRAL_PROOF.md) |
 | Internal preparation size | The scaled normalized relative wavefunction has an $`L^2`$ limit. Fixed capture probability requires radius $`\Theta(\lvert P\rvert^{-1})=\Theta((v/J)^{1/(1-z)})`$. | [Theorem, Section 4](THEOREM.md) |
 | Detuning crossover | For $`\delta=J(U_c^{-1}-U^{-1})>0`$, $`v_{\max}\sim K_zJ/\delta`$ and every maximizing momentum is $`\Theta(\delta^{1/(1-z)})`$. The near-cutoff probability and full scaled profile include both overlaps. | [Detuning theorem](DETUNING_CROSSOVER.md) |
+| Weaker-attraction velocity edge | The pole starts at nonzero $`P_c`$, and $`v_{\max}=T'_{P_c}`$ sufficiently close to the rest threshold from below. The continuum merger gives a power law for the unconditional near-edge weight, with exponent five at $`z=3/4`$. | [Subcritical transport](SUBCRITICAL_TRANSPORT.md) |
 | Rest residue and effective mass | With $`\rho=\delta^{1/(1-z)}`$, the rest contact weight is proportional to $`\rho^{2z-1}`$ and the curvature to $`J\rho^{z-2}`$, with explicit coefficients. The curvature limit is proved directly from the lattice integral. | [Rest crossover coefficients](DETUNING_CROSSOVER.md#explicit-rest-residue-and-curvature) |
 | Finite-time certificate | A deterministic-time error bound for the sharp position event combines a velocity-shell mass, band norms, and event-local continuum amplitude. | [Finite-time certificate](FINITE_TIME_CERTIFICATE.md) |
 | Uniform observation-time regime | Momentum-integrated continuum amplitude is bounded by $`C/(Jt)`$ uniformly near resonance. Sharper band norms give the sufficient time profile below. | [Observation-time theorem](OBSERVATION_TIME.md) |
@@ -68,6 +69,6 @@ Binding is relative to the continuum at the conserved total momentum. Same-site 
 
 The contact scattering framework, momentum-induced lattice binding, fractional kinetic operator, and nearby-pair detection have explicit predecessors. The [contribution account](CONTRIBUTION.md) and primary-source sections give those attributions.
 
-The [reproduction guide](../REPRODUCIBILITY.md) maps the 33 main scientific check groups, six alternative-estimate groups, three rest-crossover groups, and eight infrastructure checks to their scripts and reports. The numerical checks support the analytical account through exact identities, finite-scale comparisons, and quadrature diagnostics.
+The [reproduction guide](../REPRODUCIBILITY.md) maps the 33 main scientific check groups, six alternative-estimate groups, three rest-crossover groups, four subcritical groups, and eight infrastructure checks to their scripts and reports. The numerical checks support the analytical account through exact identities, finite-scale comparisons, and quadrature diagnostics.
 
 [Reader entry point](../README.md) · [Proof dependencies](PROOF_MAP.md)
