@@ -1,4 +1,4 @@
-name: Dimer revision hosted mathematics
+name: Check exact-source hosted mathematics
 
 on:
   pull_request:
@@ -14,15 +14,19 @@ jobs:
   capture:
     if: >-
       github.repository == 'GoGoKo699/Resonant-Dimer-Transport' &&
+      github.event.repository.private == false &&
       github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 45
     env:
-      CAPTURE_REVISION: 68bd51fbc9829d4e4706f39a50778abc685915e0
-      CAPTURE_TREE: 4f6d765db318f7b500d5123f6ad4023b5f5d7738
-      PROBE_PAGE: research/SUBCRITICAL_TRANSPORT.md
+      CAPTURE_REVISION: '911b2f9050ea0a5e2cdd1a2f5762d3bbc5547396'
+      CAPTURE_TREE: '7a91b184b34a5f98193702dfc54641db308f9adb'
+      PROBE_PAGE: 'research/SUBCRITICAL_TRANSPORT.md'
+      PAGES_FILE: ''
+      TEXT_CONTRACT: ''
+      PROBE_CONTRACT: ''
     steps:
-      - name: Check out validation code
+      - name: Check out validation helpers
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           ref: ${{ github.event.pull_request.head.sha }}
@@ -44,31 +48,147 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/hosted-dependencies" --no-audit --no-fund playwright@1.56.1 mathjax-full@3.2.1
           "$RUNNER_TEMP/hosted-dependencies/node_modules/.bin/playwright" install chromium
 
-      - name: Probe one scientific page at both widths
+      - name: Restore a prior attempt from the same exact-source workflow run
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: ${{ runner.temp }}/hosted-resume
+          key: merlin-hosted-v1-${{ env.CAPTURE_REVISION }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            merlin-hosted-v1-${{ env.CAPTURE_REVISION }}-${{ github.run_id }}-
+
+      - name: Probe one representative scientific page
+        continue-on-error: true
         shell: bash
         run: |
+          set -euo pipefail
+          args=()
+          if [[ -n "$PROBE_CONTRACT" ]]; then
+            args+=(--contract "checked-source/$PROBE_CONTRACT")
+          fi
           NODE_PATH="$RUNNER_TEMP/hosted-dependencies/node_modules" \
             node .github/merlin-hosted/probe_hosted_math.cjs \
-              --root "$GITHUB_WORKSPACE/checked-source" --repository "$GITHUB_REPOSITORY" \
+              --root checked-source --repository "$GITHUB_REPOSITORY" \
               --revision "$CAPTURE_REVISION" --page "$PROBE_PAGE" \
-              --output "$RUNNER_TEMP/hosted-probe"
+              --output "$RUNNER_TEMP/hosted-probe" "${args[@]}"
 
-      - name: Compare every tracked Markdown page at both widths
-        if: ${{ !cancelled() }}
+      - name: Capture every scoped page at both widths
+        id: capture
         shell: bash
         run: |
-          NODE_PATH="$RUNNER_TEMP/hosted-dependencies/node_modules" \
-            node .github/merlin-hosted/capture_hosted_math.cjs \
-              --root "$GITHUB_WORKSPACE/checked-source" --repository "$GITHUB_REPOSITORY" \
-              --revision "$CAPTURE_REVISION" --output "$RUNNER_TEMP/hosted-evidence"
+          set -euo pipefail
+          export NODE_PATH="$RUNNER_TEMP/hosted-dependencies/node_modules"
+          if [[ -s "$RUNNER_TEMP/hosted-probe/probe-report.json" ]]; then
+            python3 - "$RUNNER_TEMP/hosted-probe/probe-report.json" <<'PY'
+          import json
+          from pathlib import Path
+          import sys
 
-      - name: Retain exact hosted reports and screenshots
+          report = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+          if report.get("failure_category") in {"policy_denied", "access_required"}:
+              raise SystemExit("Probe identified an access or policy denial")
+          PY
+          fi
+          args=()
+          if [[ -n "$PAGES_FILE" ]]; then
+            while IFS= read -r page || [[ -n "$page" ]]; do
+              case "$page" in ''|'#'*) continue ;; esac
+              args+=(--page "$page")
+            done < "checked-source/$PAGES_FILE"
+            test "${#args[@]}" -gt 0
+          fi
+          if [[ -n "$TEXT_CONTRACT" ]]; then
+            args+=(--contract "checked-source/$TEXT_CONTRACT")
+          fi
+          previous=''
+          if [[ -s "$RUNNER_TEMP/hosted-resume/capture-state.json" ]]; then
+            previous="$RUNNER_TEMP/hosted-resume"
+          elif [[ -s "$RUNNER_TEMP/hosted-seed/hosted-evidence/capture-state.json" ]]; then
+            previous="$RUNNER_TEMP/hosted-seed/hosted-evidence"
+          fi
+
+          diagnose() {
+            python3 - "$1/capture-state.json" <<'PY'
+          import json
+          from pathlib import Path
+          import sys
+
+          path = Path(sys.argv[1])
+          if not path.is_file():
+              raise SystemExit(1)
+          state = json.loads(path.read_text(encoding="utf-8"))
+          failures = state.get("failures", [])
+          print(f"Completed {len(state.get('completed', []))} page/viewport receipts")
+          raise SystemExit(not (failures and all(f.get("category") == "transport_failure" for f in failures)))
+          PY
+          }
+
+          store_output() {
+            local output="$1"
+            printf 'evidence=%s\n' "$output" >> "$GITHUB_OUTPUT"
+            for diagnostic in "$RUNNER_TEMP"/hosted-round-*; do
+              if [[ "$diagnostic" != "$output" && -d "$diagnostic" ]]; then
+                mkdir -p "$RUNNER_TEMP/hosted-diagnostics"
+                mv -- "$diagnostic" "$RUNNER_TEMP/hosted-diagnostics/"
+              fi
+            done
+          }
+
+          for round in 1 2 3; do
+            output="$RUNNER_TEMP/hosted-round-$round"
+            resume=()
+            if [[ -n "$previous" ]]; then
+              resume+=(--resume-from "$previous")
+            fi
+            status=0
+            node .github/merlin-hosted/capture_hosted_math.cjs \
+              --root checked-source --repository "$GITHUB_REPOSITORY" \
+              --revision "$CAPTURE_REVISION" --output "$output" \
+              "${args[@]}" "${resume[@]}" || status=$?
+            if [[ "$status" -eq 0 ]]; then
+              store_output "$output"
+              exit 0
+            fi
+            if ! diagnose "$output"; then
+              store_output "$output"
+              exit "$status"
+            fi
+            previous="$output"
+            if [[ "$round" -lt 3 ]]; then
+              sleep "$((round * 3))"
+            fi
+          done
+
+          if [[ -d "$RUNNER_TEMP/hosted-resume" ]]; then
+            mv -- "$RUNNER_TEMP/hosted-resume" "$RUNNER_TEMP/hosted-cached-input"
+          fi
+          cp -a -- "$previous" "$RUNNER_TEMP/hosted-resume"
+          printf 'cache_resume=true\n' >> "$GITHUB_OUTPUT"
+          store_output "$previous"
+          exit "$status"
+
+      - name: Save exact-source transport receipts for a same-run rerun
+        if: ${{ always() && steps.capture.outputs.cache_resume == 'true' }}
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: ${{ runner.temp }}/hosted-resume
+          key: merlin-hosted-v1-${{ env.CAPTURE_REVISION }}-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Retain hosted source comparisons and screenshots
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: hosted-math-${{ env.CAPTURE_REVISION }}-${{ github.run_attempt }}
           path: |
             ${{ runner.temp }}/hosted-probe
-            ${{ runner.temp }}/hosted-evidence
+            ${{ steps.capture.outputs.evidence }}
           if-no-files-found: warn
+          retention-days: 14
+
+      - name: Retain additional transport diagnostics
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: hosted-diagnostics-${{ env.CAPTURE_REVISION }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/hosted-diagnostics
+          if-no-files-found: ignore
           retention-days: 14

@@ -205,7 +205,7 @@ $`(U/J)^2 Z(\rho k)/\rho^{2z-1}\to D_-(k)^{-1}`$. The limiting
 velocity satisfies
 
 ```math
-0<V_-(k)< z k^{z-1}<z k_c^{z-1}=K_-.
+0 \lt V_-(k) \lt z k^{z-1} \lt z k_c^{z-1}=K_-.
 ```
 
 For the lower bound use convexity and $`F(c_z)=0`$ to obtain

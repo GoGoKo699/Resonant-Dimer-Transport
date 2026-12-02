@@ -37,7 +37,7 @@ integrals, not to replace an on-shell principal value by an ordinary integral.
 ## 1. A cusp threshold
 
 Put $`\beta=(1-z)/z\in(0,1)`$. Near either minimum $`q_0=\pm P/2`$, at a
-fixed $`0<P<\pi`$, the free dispersion has the form
+fixed $`0 \lt P \lt \pi`$, the free dispersion has the form
 
 ```math
 A_P(q_0+x)-T_P=J|x|^z+g_P(x),\qquad g_P(x)=O(x).
@@ -66,7 +66,7 @@ then centered at fixed $`x=\pm1/2`$ and their regular coefficients remain
 bounded.
 
 The leading local Cauchy integral can be evaluated directly. For a fixed
-upper endpoint $`a>0`$ and $`0<y<a/2`$, let
+upper endpoint $`a>0`$ and $`0 \lt y \lt a/2`$, let
 
 ```math
 K_\beta(y)=\int_0^a\frac{r^\beta}{r-y-i0}\,dr.
@@ -92,7 +92,7 @@ K_\beta'(y)
 
 The remainder density has the same required, weaker bounds without an
 explicit coefficient. To see this, set $`\gamma=\beta+\lambda>\beta`$ and
-split its subtracted Cauchy integral into $`r<y/2`$, $`y/2<r<2y`$, and
+split its subtracted Cauchy integral into $`r \lt y/2`$, $`y/2 \lt r \lt 2y`$, and
 $`r>2y`$. The first region is estimated using the symbol bounds above. In
 the middle region subtract the value at $`r=y`$; for its derivative subtract
 also the first Taylor polynomial. The second derivative bound controls
@@ -153,7 +153,7 @@ The divided difference $`k_P`$ is analytic even when $`t^2=-\zeta`$. Also,
 
 where the square root is positive for $`\zeta>0`$ and has its cut on the
 negative real axis. The finite-endpoint remainder is analytic for
-$`|\zeta|<a^2`$. Combining the two identities gives the exact local form
+$`|\zeta| \lt a^2`$. Combining the two identities gives the exact local form
 
 ```math
 -\frac{H_P(\zeta)}{\sqrt\zeta}+R_P^{\mathrm{loc}}(\zeta),\qquad

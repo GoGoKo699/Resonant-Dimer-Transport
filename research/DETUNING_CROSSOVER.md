@@ -3,7 +3,7 @@
 ## 1. Same model, and a dimensionless distance from resonance
 
 Keep the Hamiltonian, local preparation, and unconditional same-site detector
-of the [author account](AUTHOR_ACCOUNT.md). Fix $`J>0`$ and $`1/2<z<1`$ throughout.
+of the [author account](AUTHOR_ACCOUNT.md). Fix $`J>0`$ and $`1/2 \lt z \lt 1`$ throughout.
 Approach the rest-binding resonance from the stronger-attraction side and set
 
 ```math
@@ -36,10 +36,10 @@ a_z(k,x)=|x+k/2|^z+|x-k/2|^z,
 ```
 ```math
 G_z(k,e)=\int_{\mathbb{R}}\frac{dx}{2\pi}
-\left[\frac1{a_z(k,x)-e}-\frac1{2|x|^z}\right],\qquad e < k^z.
+\left[\frac1{a_z(k,x)-e}-\frac1{2|x|^z}\right],\qquad e \lt k^z.
 ```
 
-At each $`k\ge0`$ there is a unique solution $`e_z(k)<k^z`$ of
+At each $`k\ge0`$ there is a unique solution $`e_z(k) \lt k^z`$ of
 
 ```math
 G_z(k,e_z(k))=-1.
@@ -122,7 +122,7 @@ For each fixed $`s>0`$, the corresponding probability crossover is
 \frac{\mathbf{1}_{\{|V_z(k)| > s\}}}{D_z(k)^2}\,dk.
 ```
 
-This function is finite and continuous for $`s>0`$, positive for $`0<s<K_z`$,
+This function is finite and continuous for $`s>0`$, positive for $`0 \lt s \lt K_z`$,
 and zero for $`s\ge K_z`$. Consequently, for any fixed $`0<\theta<1`$,
 
 ```math
@@ -407,7 +407,7 @@ $`I'_P(E_d)\ge cJ^{-2}\rho^{1-2z}`$. Therefore
 
 For $`k\ge1`$ and $`P=\rho k\le p_0`$, divide the exact pole equation by
 $`P^{1-z}/J`$. Its right side is $`-\delta/P^{1-z}=-k^{z-1}\in[-1,0]`$.
-Choose fixed $`e_-<e_+<1`$ such that $`F_z(e_-)<-2`$ and $`F_z(e_+)>0`$.
+Choose fixed $`e_- \lt e_+ \lt 1`$ such that $`F_z(e_-)<-2`$ and $`F_z(e_+)>0`$.
 Uniform fixed-energy-ratio lattice convergence, with sufficiently small fixed
 $`p_0`$, traps every such root in
 

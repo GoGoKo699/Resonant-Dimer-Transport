@@ -5,7 +5,7 @@
 Two distinguishable particles on the infinite lattice have
 
 ```math
-\epsilon_z(k)=J[2-2\cos k]^{z/2},\qquad 1/2 < z < 1,
+\epsilon_z(k)=J[2-2\cos k]^{z/2},\qquad 1/2 \lt z \lt 1,
 ```
 
 and onsite attraction $`-U\delta_{x_a,x_b}`$. Set $`U=U_c`$, with the exact value in [the spectral foundation](SPECTRAL_PROOF.md). Prepare
@@ -78,7 +78,7 @@ w_P(E)=\frac{\rho_{0,P}(E)}{|1-U I_P(E+i0)|^2}.
 
 **(6)**
 
-For the explicit $`A_P`$, the pushforward of $`dq/(2\pi)`$ under $`A_P`$ has a positive density at every regular interior energy. For $`0<P<\pi`$, strict concavity of $`\epsilon`$ on $`(0,\pi)`$ shows that $`A_P(q)`$ strictly decreases on $`(0,P/2)`$ and strictly increases on $`(P/2,\pi)`$. Its only half-circle critical points are the lower cusp at $`P/2`$ and the smooth maxima at $`0`$ and $`\pi`$; the $`P=\pi`$ case merges their energy values without creating a flat interval. $`A_P`$ is analytic on the remaining arcs, so it has only finitely many exceptional energy values. Therefore (5) gives an absolutely continuous measure away from those exceptional energies. Its positive imaginary part excludes an embedded pole at a regular interior energy. At a smooth band extremum the free density diverges, rather than satisfying the pole condition; at the lower cusp edge, the spectral foundation gives $`I_P(E_{th})>1/U_c`$, also excluding a pole. A singular continuous measure cannot be supported on the remaining finite exceptional set. Above the band the attractive rank-one perturbation has no eigenvalue. The spectral foundation gives the unique eigenvalue below it. These facts establish the stated atom-plus-density decomposition for almost every $`P`$. The rest threshold at $`P=0`$ has no normalizable eigenvector and in any case is a zero-measure momentum fiber.
+For the explicit $`A_P`$, the pushforward of $`dq/(2\pi)`$ under $`A_P`$ has a positive density at every regular interior energy. For $`0 \lt P \lt \pi`$, strict concavity of $`\epsilon`$ on $`(0,\pi)`$ shows that $`A_P(q)`$ strictly decreases on $`(0,P/2)`$ and strictly increases on $`(P/2,\pi)`$. Its only half-circle critical points are the lower cusp at $`P/2`$ and the smooth maxima at $`0`$ and $`\pi`$; the $`P=\pi`$ case merges their energy values without creating a flat interval. $`A_P`$ is analytic on the remaining arcs, so it has only finitely many exceptional energy values. Therefore (5) gives an absolutely continuous measure away from those exceptional energies. Its positive imaginary part excludes an embedded pole at a regular interior energy. At a smooth band extremum the free density diverges, rather than satisfying the pole condition; at the lower cusp edge, the spectral foundation gives $`I_P(E_{th})>1/U_c`$, also excluding a pole. A singular continuous measure cannot be supported on the remaining finite exceptional set. Above the band the attractive rank-one perturbation has no eigenvalue. The spectral foundation gives the unique eigenvalue below it. These facts establish the stated atom-plus-density decomposition for almost every $`P`$. The rest threshold at $`P=0`$ has no normalizable eigenvector and in any case is a zero-measure momentum fiber.
 
 It would be incorrect to infer absence of singular continuous spectrum for an arbitrary rank-one perturbation solely from its rank. Here it follows from the explicit regularity and threshold properties. Since the continuum density has total mass $`1-Z(P)`$, Riemann--Lebesgue gives (4) and $`|b_P(t)|\le1-Z(P)\le1`$.
 
@@ -109,7 +109,7 @@ W_b=\int\frac{dP}{2\pi}Z(P).}
 
 **(8)**
 
-Both are positive, and $`0<W_c<W_b<1`$. At $`z=3/4`$, numerical quadrature gives $`W_c=0.5466750044\ldots`$, $`W_b=0.7067744300\ldots`$. The difference includes bound configurations whose constituents are on different sites. $`W_c`$ is not the dimer formation probability.
+Both are positive, and $`0 \lt W_c \lt W_b \lt 1`$. At $`z=3/4`$, numerical quadrature gives $`W_c=0.5466750044\ldots`$, $`W_b=0.7067744300\ldots`$. The difference includes bound configurations whose constituents are on different sites. $`W_c`$ is not the dimer formation probability.
 
 The result takes the infinite lattice before long time. A finite ring's scattering levels recur; extending its dynamics indefinitely does not establish (7).
 
